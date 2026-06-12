@@ -1,0 +1,97 @@
+{
+  "_comment": "2026 pre-season testing data from Barcelona shakedown + Bahrain Tests 1 & 2. Sources: Crash.net, Formula1.com, The-Race.",
+  "by_team": {
+    "Ferrari": {
+      "fastest_lap_seconds": 91.992,
+      "total_laps": 389,
+      "top_speed_kmh": 328,
+      "gap_to_fastest": 0.000,
+      "reliability_score": 0.92
+    },
+    "Mercedes": {
+      "fastest_lap_seconds": 92.803,
+      "total_laps": 432,
+      "top_speed_kmh": 326,
+      "gap_to_fastest": 0.811,
+      "reliability_score": 0.96
+    },
+    "McLaren": {
+      "fastest_lap_seconds": 92.861,
+      "total_laps": 378,
+      "top_speed_kmh": 325,
+      "gap_to_fastest": 0.869,
+      "reliability_score": 0.90
+    },
+    "Red Bull Racing": {
+      "fastest_lap_seconds": 93.109,
+      "total_laps": 365,
+      "top_speed_kmh": 327,
+      "gap_to_fastest": 1.117,
+      "reliability_score": 0.88
+    },
+    "Aston Martin": {
+      "fastest_lap_seconds": 93.450,
+      "total_laps": 350,
+      "top_speed_kmh": 322,
+      "gap_to_fastest": 1.458,
+      "reliability_score": 0.85
+    },
+    "Haas": {
+      "fastest_lap_seconds": 93.620,
+      "total_laps": 404,
+      "top_speed_kmh": 320,
+      "gap_to_fastest": 1.628,
+      "reliability_score": 0.93
+    },
+    "RB": {
+      "fastest_lap_seconds": 93.780,
+      "total_laps": 407,
+      "top_speed_kmh": 321,
+      "gap_to_fastest": 1.788,
+      "reliability_score": 0.94
+    },
+    "Williams": {
+      "fastest_lap_seconds": 93.950,
+      "total_laps": 370,
+      "top_speed_kmh": 324,
+      "gap_to_fastest": 1.958,
+      "reliability_score": 0.87
+    },
+    "Alpine": {
+      "fastest_lap_seconds": 94.100,
+      "total_laps": 345,
+      "top_speed_kmh": 319,
+      "gap_to_fastest": 2.108,
+      "reliability_score": 0.84
+    },
+    "Kick Sauber": {
+      "fastest_lap_seconds": 94.350,
+      "total_laps": 310,
+      "top_speed_kmh": 318,
+      "gap_to_fastest": 2.358,
+      "reliability_score": 0.75
+    }
+  },
+  "by_driver": {
+    "Leclerc":     {"team": "Ferrari",           "fastest_lap_seconds": 91.992, "total_laps": 195},
+    "Hamilton":    {"team": "Ferrari",           "fastest_lap_seconds": 94.209, "total_laps": 194},
+    "Antonelli":   {"team": "Mercedes",          "fastest_lap_seconds": 92.803, "total_laps": 220},
+    "Russell":     {"team": "Mercedes",          "fastest_lap_seconds": 93.918, "total_laps": 212},
+    "Piastri":     {"team": "McLaren",           "fastest_lap_seconds": 92.861, "total_laps": 190},
+    "Norris":      {"team": "McLaren",           "fastest_lap_seconds": 93.100, "total_laps": 188},
+    "Verstappen":  {"team": "Red Bull Racing",   "fastest_lap_seconds": 93.109, "total_laps": 185},
+    "Tsunoda":     {"team": "Red Bull Racing",   "fastest_lap_seconds": 93.500, "total_laps": 180},
+    "Alonso":      {"team": "Aston Martin",      "fastest_lap_seconds": 93.450, "total_laps": 175},
+    "Stroll":      {"team": "Aston Martin",      "fastest_lap_seconds": 93.800, "total_laps": 175},
+    "Bearman":     {"team": "Haas",              "fastest_lap_seconds": 93.620, "total_laps": 202},
+    "Ocon":        {"team": "Haas",              "fastest_lap_seconds": 93.900, "total_laps": 202},
+    "Lawson":      {"team": "RB",                "fastest_lap_seconds": 93.780, "total_laps": 205},
+    "Hadjar":      {"team": "RB",                "fastest_lap_seconds": 94.050, "total_laps": 202},
+    "Sainz":       {"team": "Williams",          "fastest_lap_seconds": 93.950, "total_laps": 185},
+    "Albon":       {"team": "Williams",          "fastest_lap_seconds": 94.200, "total_laps": 185},
+    "Gasly":       {"team": "Alpine",            "fastest_lap_seconds": 94.100, "total_laps": 175},
+    "Doohan":      {"team": "Alpine",            "fastest_lap_seconds": 94.400, "total_laps": 170},
+    "Hulkenberg":  {"team": "Kick Sauber",       "fastest_lap_seconds": 94.350, "total_laps": 160},
+    "Bortoleto":   {"team": "Kick Sauber",       "fastest_lap_seconds": 94.700, "total_laps": 150}
+  }
+}

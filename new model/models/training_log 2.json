@@ -1,0 +1,68 @@
+[
+  {
+    "round": 1,
+    "model_type": "LightGBM",
+    "completed_2026_races": 0,
+    "train_samples": 23018
+  },
+  {
+    "round": 1,
+    "model_type": "LightGBM",
+    "completed_2026_races": 0,
+    "train_samples": 23018,
+    "winner_correct": false,
+    "podium_accuracy": 0.0,
+    "top5_accuracy": 0.0,
+    "top10_accuracy": 0.0,
+    "mean_position_error": 0,
+    "positions_within_3": 0
+  },
+  {
+    "round": 2,
+    "model_type": "StackingEnsemble",
+    "completed_2026_races": 22,
+    "train_samples": 23040
+  },
+  {
+    "round": 1,
+    "model_type": "XGBoost",
+    "completed_2026_races": 0,
+    "train_samples": 23018,
+    "winner_correct": false,
+    "podium_accuracy": 0.0,
+    "top5_accuracy": 0.0,
+    "top10_accuracy": 0.0,
+    "mean_position_error": 0,
+    "positions_within_3": 0
+  },
+  {
+    "round": 1,
+    "model_type": "XGBoost",
+    "completed_2026_races": 0,
+    "train_samples": 23018,
+    "winner_correct": false,
+    "podium_accuracy": 0.0,
+    "top5_accuracy": 0.0,
+    "top10_accuracy": 0.0,
+    "mean_position_error": 0,
+    "positions_within_3": 0
+  },
+  {
+    "round": 2,
+    "model_type": "XGBoost",
+    "completed_2026_races": 1,
+    "train_samples": 23040
+  },
+  {
+    "round": 2,
+    "model_type": "XGBoost",
+    "completed_2026_races": 1,
+    "train_samples": 23040
+  },
+  {
+    "round": 2,
+    "model_type": "XGBoost",
+    "completed_2026_races": 1,
+    "train_samples": 23040
+  }
+]

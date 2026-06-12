@@ -1,0 +1,64 @@
+{
+  "teams": [
+    {
+      "team": "Ferrari",
+      "engine": "Ferrari",
+      "drivers": ["Hamilton", "Leclerc"],
+      "regulation_impact": 1.00
+    },
+    {
+      "team": "Mercedes",
+      "engine": "Mercedes",
+      "drivers": ["Russell", "Antonelli"],
+      "regulation_impact": 0.97
+    },
+    {
+      "team": "Red Bull Racing",
+      "engine": "Ford",
+      "drivers": ["Verstappen", "Tsunoda"],
+      "regulation_impact": 0.95
+    },
+    {
+      "team": "McLaren",
+      "engine": "Mercedes",
+      "drivers": ["Norris", "Piastri"],
+      "regulation_impact": 0.96
+    },
+    {
+      "team": "Aston Martin",
+      "engine": "Honda",
+      "drivers": ["Alonso", "Stroll"],
+      "regulation_impact": 0.88
+    },
+    {
+      "team": "Alpine",
+      "engine": "Mercedes",
+      "drivers": ["Gasly", "Doohan"],
+      "regulation_impact": 0.82
+    },
+    {
+      "team": "Williams",
+      "engine": "Mercedes",
+      "drivers": ["Sainz", "Albon"],
+      "regulation_impact": 0.80
+    },
+    {
+      "team": "RB",
+      "engine": "Ford",
+      "drivers": ["Lawson", "Hadjar"],
+      "regulation_impact": 0.83
+    },
+    {
+      "team": "Kick Sauber",
+      "engine": "Audi",
+      "drivers": ["Hulkenberg", "Bortoleto"],
+      "regulation_impact": 0.78
+    },
+    {
+      "team": "Haas",
+      "engine": "Ferrari",
+      "drivers": ["Bearman", "Ocon"],
+      "regulation_impact": 0.81
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "_comment": "Manual 2026 regulation-specific scores. PU_Score: relative power unit competitiveness (0-1). Aero_Stability: X-Mode/Z-Mode aero efficiency (0-1). Driver_Experience: years of F1 experience as a proxy for adaptability.",
+  "by_driver": {
+    "Hamilton":    {"PU_Score": 0.95, "Aero_Stability": 0.90, "Driver_Experience": 18},
+    "Leclerc":     {"PU_Score": 0.95, "Aero_Stability": 0.90, "Driver_Experience": 7},
+    "Russell":     {"PU_Score": 0.93, "Aero_Stability": 0.88, "Driver_Experience": 6},
+    "Antonelli":   {"PU_Score": 0.93, "Aero_Stability": 0.88, "Driver_Experience": 1},
+    "Verstappen":  {"PU_Score": 0.90, "Aero_Stability": 0.85, "Driver_Experience": 10},
+    "Tsunoda":     {"PU_Score": 0.90, "Aero_Stability": 0.85, "Driver_Experience": 5},
+    "Norris":      {"PU_Score": 0.93, "Aero_Stability": 0.92, "Driver_Experience": 6},
+    "Piastri":     {"PU_Score": 0.93, "Aero_Stability": 0.92, "Driver_Experience": 3},
+    "Alonso":      {"PU_Score": 0.88, "Aero_Stability": 0.82, "Driver_Experience": 23},
+    "Stroll":      {"PU_Score": 0.88, "Aero_Stability": 0.82, "Driver_Experience": 8},
+    "Gasly":       {"PU_Score": 0.93, "Aero_Stability": 0.78, "Driver_Experience": 8},
+    "Doohan":      {"PU_Score": 0.93, "Aero_Stability": 0.78, "Driver_Experience": 1},
+    "Sainz":       {"PU_Score": 0.93, "Aero_Stability": 0.80, "Driver_Experience": 10},
+    "Albon":       {"PU_Score": 0.93, "Aero_Stability": 0.80, "Driver_Experience": 5},
+    "Lawson":      {"PU_Score": 0.90, "Aero_Stability": 0.83, "Driver_Experience": 1},
+    "Hadjar":      {"PU_Score": 0.90, "Aero_Stability": 0.83, "Driver_Experience": 0},
+    "Hulkenberg":  {"PU_Score": 0.75, "Aero_Stability": 0.70, "Driver_Experience": 14},
+    "Bortoleto":   {"PU_Score": 0.75, "Aero_Stability": 0.70, "Driver_Experience": 1},
+    "Bearman":     {"PU_Score": 0.95, "Aero_Stability": 0.80, "Driver_Experience": 1},
+    "Ocon":        {"PU_Score": 0.95, "Aero_Stability": 0.80, "Driver_Experience": 8}
+  }
+}

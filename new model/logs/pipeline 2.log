@@ -1,0 +1,1320 @@
+[2026-03-12 11:57:17] [INFO] SIMULATION MODE: Round 1
+[2026-03-12 11:57:17] [INFO] Session status (forced): {'fp1_done': True, 'fp2_done': True, 'fp3_done': True, 'sprint_quali_done': None, 'sprint_race_done': None, 'qualifying_done': True, 'race_done': True, 'previous_race_done': False, 'is_sprint_weekend': False}
+[2026-03-12 11:57:17] [INFO] Skipping 2026 R1 FP1 (already cached)
+[2026-03-12 11:57:17] [INFO] Skipping 2026 R1 FP2 (already cached)
+[2026-03-12 11:57:17] [INFO] Skipping 2026 R1 FP3 (already cached)
+[2026-03-12 11:57:17] [INFO] Skipping 2026 R1 Q (already cached)
+[2026-03-12 11:57:17] [INFO] Skipping 2026 R1 R (already cached)
+[2026-03-12 11:57:17] [INFO] Historical data already cached, skipping fetch
+[2026-03-12 11:57:22] [WARNING] Round 1 result exists on disk. Verifying it was excluded from features...
+[2026-03-12 11:57:22] [INFO] LEAKAGE CHECK PASSED — Round 1 features are clean.
+[2026-03-12 11:57:22] [INFO] Imputed 23018 NaN values in numeric column 'grid_position_squared' with median 132.5000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'gap_to_pole_ms' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23018 NaN values in numeric column 'q_session_eliminated' with median 3.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23018 NaN values in numeric column 'front_row_flag' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23018 NaN values in numeric column 'top5_grid_flag' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23018 NaN values in numeric column 'top10_grid_flag' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'fp1_pace_rank' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'fp1_laps_completed' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'fp2_pace_rank' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'fp2_laps_completed' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'fp3_pace_rank' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'fp3_laps_completed' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'fp2_long_run_avg_s' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'fp2_long_run_rank' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'fp2_tire_deg_rate' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'fp_avg_pace_rank' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'red_flags_caused_fp_total' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'grid_vs_fp2_pace_delta' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 22 NaN values in numeric column 'final_position' with median 11.0000
+[2026-03-12 11:57:22] [INFO] Imputed 22 NaN values in numeric column 'points_scored' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'points_last_race' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'finish_position_last_race' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'avg_finish_last3_races' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'avg_finish_last5_races' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'dnf_count_2026' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'positions_gained_last_race' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'avg_positions_gained_2026' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'team_avg_finish_2026' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'team_dnf_rate_2026' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'driver_consistency_score' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 3912 NaN values in numeric column 'age' with median 30.0000
+[2026-03-12 11:57:22] [INFO] Imputed 3912 NaN values in numeric column 'driver_age' with median 30.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'driver_experience_years' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 22 NaN values in numeric column 'constructor_avg_at_circuit_3yr' with median 11.5545
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'driver_2025_championship_pos' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'constructor_2025_championship_pos' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'circuit_lap_count' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Imputed 23040 NaN values in numeric column 'circuit_length_km' with median 0.0000
+[2026-03-12 11:57:22] [INFO] Saved features to data/processed/features_master.csv (23040 rows)
+[2026-03-12 11:57:25] [INFO] Top 10 feature importance:
+constructor_avg_at_circuit_3yr    2914
+grid_position                     1941
+circuit_type_encoded              1709
+age                               1509
+points_scored                      701
+is_street_circuit                  226
+q_session_eliminated                 0
+driver_age                           0
+positions_gained_last_race           0
+avg_positions_gained_2026            0
+[2026-03-12 11:57:25] [INFO] Model trained: LightGBM, 0 2026 races
+[2026-03-12 11:57:25] [WARNING] WARNING: Features may not be differentiating drivers. 34 of 41 features are constant or NaN.
+[2026-03-12 11:57:29] [INFO] Saved prediction to predictions/round_01_prediction.json and predictions/round_01_prediction.md
+[2026-03-12 11:57:29] [INFO] Evaluating prediction for Round 1...
+[2026-03-12 11:57:29] [INFO] Loading data for Australian Grand Prix - Race [v3.8.1]
+[2026-03-12 11:57:29] [INFO] Using cached data for session_info
+[2026-03-12 11:57:29] [INFO] Using cached data for driver_info
+[2026-03-12 11:57:29] [INFO] Using cached data for session_status_data
+[2026-03-12 11:57:29] [INFO] Using cached data for lap_count
+[2026-03-12 11:57:29] [INFO] Using cached data for track_status_data
+[2026-03-12 11:57:29] [INFO] Using cached data for _extended_timing_data
+[2026-03-12 11:57:29] [INFO] Using cached data for timing_app_data
+[2026-03-12 11:57:29] [INFO] Processing timing data...
+[2026-03-12 11:57:30] [WARNING] No lap data for driver 81
+[2026-03-12 11:57:30] [WARNING] Failed to perform lap accuracy check - all laps marked as inaccurate (driver 81)
+[2026-03-12 11:57:30] [INFO] Using cached data for car_data
+[2026-03-12 11:57:30] [INFO] Using cached data for position_data
+[2026-03-12 11:57:31] [INFO] Using cached data for weather_data
+[2026-03-12 11:57:31] [INFO] Using cached data for race_control_messages
+[2026-03-12 11:57:31] [INFO] Finished loading data for 22 drivers: ['63', '12', '16', '44', '1', '3', '87', '41', '5', '10', '31', '23', '30', '43', '55', '11', '18', '14', '77', '6', '81', '27']
+[2026-03-12 11:57:31] [INFO] Saved laps to data/raw/sessions/2026_R1_R_laps.csv
+[2026-03-12 11:57:31] [INFO] Saved results to data/raw/sessions/2026_R1_R_results.csv
+[2026-03-12 11:57:31] [INFO] Evaluation: winner_correct=False, podium=0.00%, MAE=0.00
+[2026-03-12 11:57:31] [INFO] Running re-run consistency check...
+[2026-03-12 11:57:31] [WARNING] WARNING: Features may not be differentiating drivers. 34 of 41 features are constant or NaN.
+[2026-03-12 11:57:36] [INFO] Saved prediction to predictions/round_01_prediction.json and predictions/round_01_prediction.md
+[2026-03-12 11:57:36] [INFO] LEAKAGE TEST PASSED — predictions identical across runs
+[2026-03-12 11:57:36] [INFO] Simulation complete.
+[2026-03-12 11:57:41] [INFO] Detected current round: 2 (race date: 2026-03-15 07:00:00+00:00)
+[2026-03-12 11:57:41] [INFO] Current round: 2
+[2026-03-12 11:57:41] [INFO] Session status: {'fp1_done': False, 'fp2_done': False, 'fp3_done': False, 'sprint_quali_done': False, 'sprint_race_done': False, 'qualifying_done': False, 'race_done': False, 'previous_race_done': False, 'is_sprint_weekend': True}
+[2026-03-12 11:57:41] [INFO] Historical data already cached, skipping fetch
+[2026-03-12 11:57:46] [INFO] LEAKAGE CHECK PASSED — Round 2 features are clean.
+[2026-03-12 11:57:46] [INFO] Imputed 23040 NaN values in numeric column 'grid_position_squared' with median 132.5000
+[2026-03-12 11:57:46] [INFO] Imputed 23062 NaN values in numeric column 'gap_to_pole_ms' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23040 NaN values in numeric column 'q_session_eliminated' with median 3.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23040 NaN values in numeric column 'front_row_flag' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23040 NaN values in numeric column 'top5_grid_flag' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23040 NaN values in numeric column 'top10_grid_flag' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23062 NaN values in numeric column 'fp1_pace_rank' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23062 NaN values in numeric column 'fp1_laps_completed' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23062 NaN values in numeric column 'fp2_pace_rank' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23062 NaN values in numeric column 'fp2_laps_completed' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23062 NaN values in numeric column 'fp3_pace_rank' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23062 NaN values in numeric column 'fp3_laps_completed' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23062 NaN values in numeric column 'fp2_long_run_avg_s' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23062 NaN values in numeric column 'fp2_long_run_rank' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23062 NaN values in numeric column 'fp2_tire_deg_rate' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23062 NaN values in numeric column 'fp_avg_pace_rank' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23062 NaN values in numeric column 'red_flags_caused_fp_total' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23062 NaN values in numeric column 'grid_vs_fp2_pace_delta' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 22 NaN values in numeric column 'final_position' with median 11.0000
+[2026-03-12 11:57:46] [INFO] Imputed 22 NaN values in numeric column 'points_scored' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 22 NaN values in numeric column 'grid_position' with median 11.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23040 NaN values in numeric column 'points_last_race' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23040 NaN values in numeric column 'finish_position_last_race' with median 11.5000
+[2026-03-12 11:57:46] [INFO] Imputed 23040 NaN values in numeric column 'avg_finish_last3_races' with median 11.5000
+[2026-03-12 11:57:46] [INFO] Imputed 23040 NaN values in numeric column 'avg_finish_last5_races' with median 11.5000
+[2026-03-12 11:57:46] [INFO] Imputed 23040 NaN values in numeric column 'dnf_count_2026' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23040 NaN values in numeric column 'positions_gained_last_race' with median 1.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23040 NaN values in numeric column 'avg_positions_gained_2026' with median 1.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23062 NaN values in numeric column 'team_avg_finish_2026' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23062 NaN values in numeric column 'team_dnf_rate_2026' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23062 NaN values in numeric column 'driver_consistency_score' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 3912 NaN values in numeric column 'age' with median 30.0000
+[2026-03-12 11:57:46] [INFO] Imputed 3912 NaN values in numeric column 'driver_age' with median 30.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23062 NaN values in numeric column 'driver_experience_years' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 44 NaN values in numeric column 'constructor_avg_at_circuit_3yr' with median 11.5545
+[2026-03-12 11:57:46] [INFO] Imputed 23062 NaN values in numeric column 'driver_2025_championship_pos' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23062 NaN values in numeric column 'constructor_2025_championship_pos' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23062 NaN values in numeric column 'circuit_lap_count' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Imputed 23062 NaN values in numeric column 'circuit_length_km' with median 0.0000
+[2026-03-12 11:57:46] [INFO] Saved features to data/processed/features_master.csv (23062 rows)
+[2026-03-12 11:59:18] [INFO] Model trained: StackingEnsemble, 22 2026 races
+[2026-03-12 11:59:18] [INFO] Pipeline complete.
+[2026-03-12 13:53:40] [INFO] SIMULATION MODE: Round 1
+[2026-03-12 13:53:42] [INFO] Session status (forced): {'fp1_done': True, 'fp2_done': True, 'fp3_done': True, 'sprint_quali_done': None, 'sprint_race_done': None, 'qualifying_done': True, 'race_done': True, 'previous_race_done': False, 'is_sprint_weekend': False}
+[2026-03-12 13:53:42] [INFO] Skipping 2026 R1 FP1 (already cached)
+[2026-03-12 13:53:42] [INFO] Skipping 2026 R1 FP2 (already cached)
+[2026-03-12 13:53:42] [INFO] Skipping 2026 R1 FP3 (already cached)
+[2026-03-12 13:53:42] [INFO] Skipping 2026 R1 Q (already cached)
+[2026-03-12 13:53:42] [INFO] Skipping 2026 R1 R (already cached)
+[2026-03-12 13:53:42] [INFO] Historical data already cached, skipping fetch
+[2026-03-12 13:53:47] [WARNING] Round 1 result exists on disk. Verifying it was excluded from features...
+[2026-03-12 13:53:47] [INFO] LEAKAGE CHECK PASSED — Round 1 features are clean.
+[2026-03-12 13:53:47] [INFO] Imputed 23018 NaN values in numeric column 'grid_position_squared' with median 132.5000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'gap_to_pole_ms' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23018 NaN values in numeric column 'q_session_eliminated' with median 3.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23018 NaN values in numeric column 'front_row_flag' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23018 NaN values in numeric column 'top5_grid_flag' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23018 NaN values in numeric column 'top10_grid_flag' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'fp1_pace_rank' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'fp1_laps_completed' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'fp2_pace_rank' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'fp2_laps_completed' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'fp3_pace_rank' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'fp3_laps_completed' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'fp2_long_run_avg_s' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'fp2_long_run_rank' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'fp2_tire_deg_rate' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'fp_avg_pace_rank' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'red_flags_caused_fp_total' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'grid_vs_fp2_pace_delta' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 22 NaN values in numeric column 'final_position' with median 11.0000
+[2026-03-12 13:53:47] [INFO] Imputed 22 NaN values in numeric column 'points_scored' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'points_last_race' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'finish_position_last_race' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'avg_finish_last3_races' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'avg_finish_last5_races' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'dnf_count_2026' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'positions_gained_last_race' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'avg_positions_gained_2026' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'team_avg_finish_2026' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'team_dnf_rate_2026' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'driver_consistency_score' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 3912 NaN values in numeric column 'age' with median 30.0000
+[2026-03-12 13:53:47] [INFO] Imputed 3912 NaN values in numeric column 'driver_age' with median 30.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'driver_experience_years' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 22 NaN values in numeric column 'constructor_avg_at_circuit_3yr' with median 11.5545
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'driver_2025_championship_pos' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'constructor_2025_championship_pos' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'circuit_lap_count' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Imputed 23040 NaN values in numeric column 'circuit_length_km' with median 0.0000
+[2026-03-12 13:53:47] [INFO] Saved features to data/processed/features_master.csv (23040 rows)
+[2026-03-12 13:53:48] [INFO] Training on rounds: []
+[2026-03-12 13:53:48] [INFO] Total training rows: 23018
+[2026-03-12 13:53:48] [INFO] Feature selection skipped — need 5+ races of 2026 data
+[2026-03-12 13:53:48] [INFO] Round 1: Auto-tuning skipped — need 3+ races
+[2026-03-12 13:53:48] [INFO] Round 1: Using saved params from best_params.json
+[2026-03-12 13:54:13] [INFO] SIMULATION MODE: Round 1
+[2026-03-12 13:54:13] [INFO] Session status (forced): {'fp1_done': True, 'fp2_done': True, 'fp3_done': True, 'sprint_quali_done': None, 'sprint_race_done': None, 'qualifying_done': True, 'race_done': True, 'previous_race_done': False, 'is_sprint_weekend': False}
+[2026-03-12 13:54:13] [INFO] Skipping 2026 R1 FP1 (already cached)
+[2026-03-12 13:54:13] [INFO] Skipping 2026 R1 FP2 (already cached)
+[2026-03-12 13:54:13] [INFO] Skipping 2026 R1 FP3 (already cached)
+[2026-03-12 13:54:13] [INFO] Skipping 2026 R1 Q (already cached)
+[2026-03-12 13:54:13] [INFO] Skipping 2026 R1 R (already cached)
+[2026-03-12 13:54:13] [INFO] Historical data already cached, skipping fetch
+[2026-03-12 13:54:19] [WARNING] Round 1 result exists on disk. Verifying it was excluded from features...
+[2026-03-12 13:54:19] [INFO] LEAKAGE CHECK PASSED — Round 1 features are clean.
+[2026-03-12 13:54:19] [INFO] Imputed 23018 NaN values in numeric column 'grid_position_squared' with median 132.5000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'gap_to_pole_ms' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23018 NaN values in numeric column 'q_session_eliminated' with median 3.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23018 NaN values in numeric column 'front_row_flag' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23018 NaN values in numeric column 'top5_grid_flag' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23018 NaN values in numeric column 'top10_grid_flag' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'fp1_pace_rank' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'fp1_laps_completed' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'fp2_pace_rank' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'fp2_laps_completed' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'fp3_pace_rank' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'fp3_laps_completed' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'fp2_long_run_avg_s' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'fp2_long_run_rank' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'fp2_tire_deg_rate' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'fp_avg_pace_rank' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'red_flags_caused_fp_total' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'grid_vs_fp2_pace_delta' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 22 NaN values in numeric column 'final_position' with median 11.0000
+[2026-03-12 13:54:19] [INFO] Imputed 22 NaN values in numeric column 'points_scored' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'points_last_race' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'finish_position_last_race' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'avg_finish_last3_races' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'avg_finish_last5_races' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'dnf_count_2026' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'positions_gained_last_race' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'avg_positions_gained_2026' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'team_avg_finish_2026' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'team_dnf_rate_2026' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'driver_consistency_score' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 3912 NaN values in numeric column 'age' with median 30.0000
+[2026-03-12 13:54:19] [INFO] Imputed 3912 NaN values in numeric column 'driver_age' with median 30.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'driver_experience_years' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 22 NaN values in numeric column 'constructor_avg_at_circuit_3yr' with median 11.5545
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'driver_2025_championship_pos' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'constructor_2025_championship_pos' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'circuit_lap_count' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Imputed 23040 NaN values in numeric column 'circuit_length_km' with median 0.0000
+[2026-03-12 13:54:19] [INFO] Saved features to data/processed/features_master.csv (23040 rows)
+[2026-03-12 13:54:20] [INFO] Training on rounds: []
+[2026-03-12 13:54:20] [INFO] Total training rows: 23018
+[2026-03-12 13:54:20] [INFO] Feature selection skipped — need 5+ races of 2026 data
+[2026-03-12 13:54:20] [INFO] Round 1: Auto-tuning skipped — need 3+ races
+[2026-03-12 13:54:20] [INFO] Round 1: Using saved params from best_params.json
+[2026-03-12 13:54:37] [INFO] SIMULATION MODE: Round 1
+[2026-03-12 13:54:38] [INFO] Session status (forced): {'fp1_done': True, 'fp2_done': True, 'fp3_done': True, 'sprint_quali_done': None, 'sprint_race_done': None, 'qualifying_done': True, 'race_done': True, 'previous_race_done': False, 'is_sprint_weekend': False}
+[2026-03-12 13:54:38] [INFO] Skipping 2026 R1 FP1 (already cached)
+[2026-03-12 13:54:38] [INFO] Skipping 2026 R1 FP2 (already cached)
+[2026-03-12 13:54:38] [INFO] Skipping 2026 R1 FP3 (already cached)
+[2026-03-12 13:54:38] [INFO] Skipping 2026 R1 Q (already cached)
+[2026-03-12 13:54:38] [INFO] Skipping 2026 R1 R (already cached)
+[2026-03-12 13:54:38] [INFO] Historical data already cached, skipping fetch
+[2026-03-12 13:54:43] [WARNING] Round 1 result exists on disk. Verifying it was excluded from features...
+[2026-03-12 13:54:43] [INFO] LEAKAGE CHECK PASSED — Round 1 features are clean.
+[2026-03-12 13:54:43] [INFO] Imputed 23018 NaN values in numeric column 'grid_position_squared' with median 132.5000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'gap_to_pole_ms' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23018 NaN values in numeric column 'q_session_eliminated' with median 3.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23018 NaN values in numeric column 'front_row_flag' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23018 NaN values in numeric column 'top5_grid_flag' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23018 NaN values in numeric column 'top10_grid_flag' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'fp1_pace_rank' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'fp1_laps_completed' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'fp2_pace_rank' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'fp2_laps_completed' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'fp3_pace_rank' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'fp3_laps_completed' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'fp2_long_run_avg_s' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'fp2_long_run_rank' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'fp2_tire_deg_rate' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'fp_avg_pace_rank' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'red_flags_caused_fp_total' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'grid_vs_fp2_pace_delta' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 22 NaN values in numeric column 'final_position' with median 11.0000
+[2026-03-12 13:54:43] [INFO] Imputed 22 NaN values in numeric column 'points_scored' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'points_last_race' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'finish_position_last_race' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'avg_finish_last3_races' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'avg_finish_last5_races' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'dnf_count_2026' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'positions_gained_last_race' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'avg_positions_gained_2026' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'team_avg_finish_2026' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'team_dnf_rate_2026' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'driver_consistency_score' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 3912 NaN values in numeric column 'age' with median 30.0000
+[2026-03-12 13:54:43] [INFO] Imputed 3912 NaN values in numeric column 'driver_age' with median 30.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'driver_experience_years' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 22 NaN values in numeric column 'constructor_avg_at_circuit_3yr' with median 11.5545
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'driver_2025_championship_pos' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'constructor_2025_championship_pos' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'circuit_lap_count' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Imputed 23040 NaN values in numeric column 'circuit_length_km' with median 0.0000
+[2026-03-12 13:54:43] [INFO] Saved features to data/processed/features_master.csv (23040 rows)
+[2026-03-12 13:54:44] [INFO] Training on rounds: []
+[2026-03-12 13:54:44] [INFO] Total training rows: 23018
+[2026-03-12 13:54:44] [INFO] Feature selection skipped — need 5+ races of 2026 data
+[2026-03-12 13:54:44] [INFO] Round 1: Auto-tuning skipped — need 3+ races
+[2026-03-12 13:54:44] [INFO] Round 1: Using saved params from best_params.json
+[2026-03-12 13:54:45] [INFO] Previous model incompatible with current features: feature_names mismatch: ['grid_position_squared', 'gap_to_pole_ms', 'q_session_e
+[2026-03-12 13:54:45] [INFO] Replacing with new model.
+[2026-03-12 13:54:45] [INFO] Top 10 feature importance:
+points_scored                     0.865724
+grid_position                     0.035278
+constructor_avg_at_circuit_3yr    0.029398
+age                               0.022541
+circuit_type_encoded              0.017372
+is_street_circuit                 0.016291
+driver_age                        0.013395
+top5_grid_flag                    0.000000
+positions_gained_last_race        0.000000
+avg_positions_gained_2026         0.000000
+[2026-03-12 13:54:45] [INFO] Model trained: XGBoost, 0 2026 races
+[2026-03-12 13:54:45] [WARNING] WARNING: Features may not be differentiating drivers. 34 of 41 features are constant or NaN.
+[2026-03-12 13:54:50] [INFO] Saved prediction to predictions/round_01_prediction.json and predictions/round_01_prediction.md
+[2026-03-12 13:54:50] [INFO] Evaluating prediction for Round 1...
+[2026-03-12 13:54:50] [INFO] Loading data for Australian Grand Prix - Race [v3.8.1]
+[2026-03-12 13:54:50] [INFO] Using cached data for session_info
+[2026-03-12 13:54:50] [INFO] Using cached data for driver_info
+[2026-03-12 13:54:52] [INFO] Using cached data for session_status_data
+[2026-03-12 13:54:52] [INFO] Using cached data for lap_count
+[2026-03-12 13:54:52] [INFO] Using cached data for track_status_data
+[2026-03-12 13:54:52] [INFO] Using cached data for _extended_timing_data
+[2026-03-12 13:54:52] [INFO] Using cached data for timing_app_data
+[2026-03-12 13:54:52] [INFO] Processing timing data...
+[2026-03-12 13:54:52] [WARNING] No lap data for driver 81
+[2026-03-12 13:54:52] [WARNING] Failed to perform lap accuracy check - all laps marked as inaccurate (driver 81)
+[2026-03-12 13:54:53] [INFO] Using cached data for car_data
+[2026-03-12 13:54:53] [INFO] Using cached data for position_data
+[2026-03-12 13:54:54] [INFO] Using cached data for weather_data
+[2026-03-12 13:54:54] [INFO] Using cached data for race_control_messages
+[2026-03-12 13:54:54] [INFO] Finished loading data for 22 drivers: ['63', '12', '16', '44', '1', '3', '87', '41', '5', '10', '31', '23', '30', '43', '55', '11', '18', '14', '77', '6', '81', '27']
+[2026-03-12 13:54:54] [INFO] Saved laps to data/raw/sessions/2026_R1_R_laps.csv
+[2026-03-12 13:54:54] [INFO] Saved results to data/raw/sessions/2026_R1_R_results.csv
+[2026-03-12 13:54:54] [INFO] Evaluation: winner_correct=False, podium=0.00%, MAE=0.00
+[2026-03-12 13:54:54] [INFO] Running re-run consistency check...
+[2026-03-12 13:54:55] [WARNING] WARNING: Features may not be differentiating drivers. 34 of 41 features are constant or NaN.
+[2026-03-12 13:54:59] [INFO] Saved prediction to predictions/round_01_prediction.json and predictions/round_01_prediction.md
+[2026-03-12 13:54:59] [INFO] LEAKAGE TEST PASSED ✅
+[2026-03-12 13:54:59] [INFO] Simulation complete.
+[2026-03-12 13:55:02] [INFO] SIMULATION MODE: Round 2
+[2026-03-12 13:55:02] [INFO] Session status (forced): {'fp1_done': True, 'fp2_done': True, 'fp3_done': False, 'sprint_quali_done': True, 'sprint_race_done': True, 'qualifying_done': True, 'race_done': True, 'previous_race_done': True, 'is_sprint_weekend': True}
+[2026-03-12 13:55:02] [INFO] Fetching 2026 R2 FP1
+[2026-03-12 13:55:02] [INFO] Loading data for Chinese Grand Prix - Practice 1 [v3.8.1]
+[2026-03-12 13:55:02] [INFO] No cached data found for session_info. Loading data...
+[2026-03-12 13:55:02] [INFO] Fetching session info data...
+[2026-03-12 13:55:07] [WARNING] Failed to load session info data!
+[2026-03-12 13:55:07] [INFO] No cached data found for driver_info. Loading data...
+[2026-03-12 13:55:07] [INFO] Fetching driver list...
+[2026-03-12 13:55:11] [WARNING] Failed to load extended driver information!
+[2026-03-12 13:55:13] [WARNING] No result data for this session available on Ergast! (This is expected for recent sessions)
+[2026-03-12 13:55:13] [WARNING] Failed to load driver list and session results!
+[2026-03-12 13:55:13] [INFO] No cached data found for session_status_data. Loading data...
+[2026-03-12 13:55:13] [INFO] Fetching session status data...
+[2026-03-12 13:55:18] [WARNING] Failed to load session status data!
+[2026-03-12 13:55:18] [INFO] No cached data found for track_status_data. Loading data...
+[2026-03-12 13:55:18] [INFO] Fetching track status data...
+[2026-03-12 13:55:22] [WARNING] Failed to load track status data!
+[2026-03-12 13:55:22] [INFO] No cached data found for _extended_timing_data. Loading data...
+[2026-03-12 13:55:22] [INFO] Fetching timing data...
+[2026-03-12 13:55:26] [WARNING] Failed to load timing data!
+[2026-03-12 13:55:26] [INFO] No cached data found for car_data. Loading data...
+[2026-03-12 13:55:26] [INFO] Fetching car data...
+[2026-03-12 13:55:30] [WARNING] Car telemetry data is unavailable!
+[2026-03-12 13:55:30] [INFO] No cached data found for position_data. Loading data...
+[2026-03-12 13:55:30] [INFO] Fetching position data...
+[2026-03-12 13:55:35] [WARNING] Car position data is unavailable!
+[2026-03-12 13:55:35] [WARNING] Failed to determine `Session.t0_date`!
+[2026-03-12 13:55:35] [INFO] No cached data found for weather_data. Loading data...
+[2026-03-12 13:55:35] [INFO] Fetching weather data...
+[2026-03-12 13:55:39] [INFO] SIMULATION MODE: Round 2
+[2026-03-12 13:55:39] [INFO] Session status (forced): {'fp1_done': True, 'fp2_done': True, 'fp3_done': False, 'sprint_quali_done': True, 'sprint_race_done': True, 'qualifying_done': True, 'race_done': True, 'previous_race_done': True, 'is_sprint_weekend': True}
+[2026-03-12 13:55:39] [INFO] Fetching 2026 R2 FP1
+[2026-03-12 13:55:39] [INFO] Loading data for Chinese Grand Prix - Practice 1 [v3.8.1]
+[2026-03-12 13:55:39] [INFO] No cached data found for session_info. Loading data...
+[2026-03-12 13:55:39] [INFO] Fetching session info data...
+[2026-03-12 13:55:39] [WARNING] Failed to load weather data!
+[2026-03-12 13:55:39] [INFO] No cached data found for race_control_messages. Loading data...
+[2026-03-12 13:55:39] [INFO] Fetching race control messages...
+[2026-03-12 13:55:43] [WARNING] Failed to load session info data!
+[2026-03-12 13:55:43] [INFO] No cached data found for driver_info. Loading data...
+[2026-03-12 13:55:43] [INFO] Fetching driver list...
+[2026-03-12 13:55:43] [WARNING] Failed to load race control messages!
+[2026-03-12 13:55:43] [INFO] Finished loading data for 0 drivers: []
+[2026-03-12 13:55:43] [WARNING] Could not save laps: The data you are trying to access has not been loaded yet. See `Session.load`
+[2026-03-12 13:55:43] [INFO] Fetching 2026 R2 FP2
+[2026-03-12 13:55:43] [WARNING] Failed to load session 2026 R2 FP2: Session type 'FP2' does not exist for this event
+[2026-03-12 13:55:43] [INFO] Fetching 2026 R2 SQ
+[2026-03-12 13:55:43] [INFO] Loading data for Chinese Grand Prix - Sprint Qualifying [v3.8.1]
+[2026-03-12 13:55:43] [INFO] No cached data found for session_info. Loading data...
+[2026-03-12 13:55:43] [INFO] Fetching session info data...
+[2026-03-12 13:55:47] [WARNING] Failed to load extended driver information!
+[2026-03-12 13:55:47] [WARNING] No result data for this session available on Ergast! (This is expected for recent sessions)
+[2026-03-12 13:55:47] [WARNING] Failed to load driver list and session results!
+[2026-03-12 13:55:47] [INFO] No cached data found for session_status_data. Loading data...
+[2026-03-12 13:55:47] [INFO] Fetching session status data...
+[2026-03-12 13:55:47] [WARNING] Failed to load session info data!
+[2026-03-12 13:55:47] [INFO] No cached data found for driver_info. Loading data...
+[2026-03-12 13:55:47] [INFO] Fetching driver list...
+[2026-03-12 13:55:51] [WARNING] Failed to load extended driver information!
+[2026-03-12 13:55:51] [WARNING] Sprint Qualifying is not supported by Ergast! Limited results are calculated from timing data.
+[2026-03-12 13:55:51] [WARNING] Failed to load driver list and session results!
+[2026-03-12 13:55:51] [INFO] No cached data found for session_status_data. Loading data...
+[2026-03-12 13:55:51] [INFO] Fetching session status data...
+[2026-03-12 13:55:51] [WARNING] Failed to load session status data!
+[2026-03-12 13:55:51] [INFO] No cached data found for track_status_data. Loading data...
+[2026-03-12 13:55:51] [INFO] Fetching track status data...
+[2026-03-12 13:56:23] [WARNING] Failed to load session status data!
+[2026-03-12 13:56:23] [INFO] No cached data found for track_status_data. Loading data...
+[2026-03-12 13:56:23] [INFO] Fetching track status data...
+[2026-03-12 13:56:23] [WARNING] Failed to load track status data!
+[2026-03-12 13:56:23] [INFO] No cached data found for _extended_timing_data. Loading data...
+[2026-03-12 13:56:23] [INFO] Fetching timing data...
+[2026-03-12 13:56:26] [WARNING] Failed to load timing data!
+[2026-03-12 13:56:26] [INFO] No cached data found for car_data. Loading data...
+[2026-03-12 13:56:26] [INFO] Fetching car data...
+[2026-03-12 13:56:27] [WARNING] Failed to load track status data!
+[2026-03-12 13:56:27] [INFO] No cached data found for _extended_timing_data. Loading data...
+[2026-03-12 13:56:27] [INFO] Fetching timing data...
+[2026-03-12 13:56:45] [WARNING] Failed to load telemetry data!
+[2026-03-12 13:56:45] [INFO] No cached data found for weather_data. Loading data...
+[2026-03-12 13:56:45] [INFO] Fetching weather data...
+[2026-03-12 13:56:45] [WARNING] Failed to load timing data!
+[2026-03-12 13:56:45] [INFO] No cached data found for car_data. Loading data...
+[2026-03-12 13:56:45] [INFO] Fetching car data...
+[2026-03-12 13:56:49] [WARNING] Car telemetry data is unavailable!
+[2026-03-12 13:56:49] [INFO] No cached data found for position_data. Loading data...
+[2026-03-12 13:56:49] [INFO] Fetching position data...
+[2026-03-12 13:56:49] [WARNING] Failed to load weather data!
+[2026-03-12 13:56:49] [INFO] No cached data found for race_control_messages. Loading data...
+[2026-03-12 13:56:49] [INFO] Fetching race control messages...
+[2026-03-12 13:56:53] [WARNING] Car position data is unavailable!
+[2026-03-12 13:56:53] [WARNING] Failed to determine `Session.t0_date`!
+[2026-03-12 13:56:53] [INFO] No cached data found for weather_data. Loading data...
+[2026-03-12 13:56:53] [INFO] Fetching weather data...
+[2026-03-12 13:56:53] [WARNING] Failed to load race control messages!
+[2026-03-12 13:56:53] [INFO] Finished loading data for 0 drivers: []
+[2026-03-12 13:56:53] [WARNING] Could not save laps: The data you are trying to access has not been loaded yet. See `Session.load`
+[2026-03-12 13:56:53] [INFO] Fetching 2026 R2 FP2
+[2026-03-12 13:56:53] [WARNING] Failed to load session 2026 R2 FP2: Session type 'FP2' does not exist for this event
+[2026-03-12 13:56:53] [INFO] Fetching 2026 R2 SQ
+[2026-03-12 13:56:53] [INFO] Loading data for Chinese Grand Prix - Sprint Qualifying [v3.8.1]
+[2026-03-12 13:56:53] [INFO] No cached data found for session_info. Loading data...
+[2026-03-12 13:56:53] [INFO] Fetching session info data...
+[2026-03-12 13:56:57] [WARNING] Failed to load weather data!
+[2026-03-12 13:56:57] [INFO] No cached data found for race_control_messages. Loading data...
+[2026-03-12 13:56:57] [INFO] Fetching race control messages...
+[2026-03-12 13:56:57] [WARNING] Failed to load session info data!
+[2026-03-12 13:56:57] [INFO] No cached data found for driver_info. Loading data...
+[2026-03-12 13:56:57] [INFO] Fetching driver list...
+[2026-03-12 13:57:16] [WARNING] Failed to load race control messages!
+[2026-03-12 13:57:16] [INFO] Finished loading data for 0 drivers: []
+[2026-03-12 13:57:16] [WARNING] Could not save laps: The data you are trying to access has not been loaded yet. See `Session.load`
+[2026-03-12 13:57:16] [INFO] Fetching 2026 R2 S
+[2026-03-12 13:57:16] [INFO] Loading data for Chinese Grand Prix - Sprint [v3.8.1]
+[2026-03-12 13:57:16] [INFO] No cached data found for session_info. Loading data...
+[2026-03-12 13:57:16] [INFO] Fetching session info data...
+[2026-03-12 13:57:16] [WARNING] Failed to load extended driver information!
+[2026-03-12 13:57:16] [WARNING] Sprint Qualifying is not supported by Ergast! Limited results are calculated from timing data.
+[2026-03-12 13:57:16] [WARNING] Failed to load driver list and session results!
+[2026-03-12 13:57:16] [INFO] No cached data found for session_status_data. Loading data...
+[2026-03-12 13:57:16] [INFO] Fetching session status data...
+[2026-03-12 13:57:20] [WARNING] Failed to load session info data!
+[2026-03-12 13:57:20] [INFO] No cached data found for driver_info. Loading data...
+[2026-03-12 13:57:20] [INFO] Fetching driver list...
+[2026-03-12 13:57:20] [WARNING] Failed to load session status data!
+[2026-03-12 13:57:20] [INFO] No cached data found for track_status_data. Loading data...
+[2026-03-12 13:57:20] [INFO] Fetching track status data...
+[2026-03-12 13:57:51] [WARNING] Failed to load track status data!
+[2026-03-12 13:57:51] [WARNING] Failed to load extended driver information!
+[2026-03-12 13:57:51] [INFO] No cached data found for _extended_timing_data. Loading data...
+[2026-03-12 13:57:51] [INFO] Fetching timing data...
+[2026-03-12 13:57:56] [WARNING] Failed to load result data from Ergast!
+[2026-03-12 13:57:56] [WARNING] No result data for this session available on Ergast! (This is expected for recent sessions)
+[2026-03-12 13:57:56] [WARNING] Failed to load driver list and session results!
+[2026-03-12 13:57:56] [INFO] No cached data found for session_status_data. Loading data...
+[2026-03-12 13:57:56] [INFO] Fetching session status data...
+[2026-03-12 13:58:10] [WARNING] Failed to load timing data!
+[2026-03-12 13:58:10] [INFO] No cached data found for car_data. Loading data...
+[2026-03-12 13:58:10] [INFO] Fetching car data...
+[2026-03-12 13:58:15] [WARNING] Car telemetry data is unavailable!
+[2026-03-12 13:58:15] [INFO] No cached data found for position_data. Loading data...
+[2026-03-12 13:58:15] [INFO] Fetching position data...
+[2026-03-12 13:58:16] [WARNING] Failed to load session status data!
+[2026-03-12 13:58:16] [INFO] No cached data found for lap_count. Loading data...
+[2026-03-12 13:58:16] [INFO] Fetching lap count data...
+[2026-03-12 13:58:19] [WARNING] Car position data is unavailable!
+[2026-03-12 13:58:19] [WARNING] Failed to determine `Session.t0_date`!
+[2026-03-12 13:58:19] [INFO] No cached data found for weather_data. Loading data...
+[2026-03-12 13:58:19] [INFO] Fetching weather data...
+[2026-03-12 13:58:20] [WARNING] Failed to load total lap count!
+[2026-03-12 13:58:20] [INFO] No cached data found for track_status_data. Loading data...
+[2026-03-12 13:58:20] [INFO] Fetching track status data...
+[2026-03-12 13:58:24] [WARNING] Failed to load weather data!
+[2026-03-12 13:58:24] [INFO] No cached data found for race_control_messages. Loading data...
+[2026-03-12 13:58:24] [INFO] Fetching race control messages...
+[2026-03-12 13:58:25] [WARNING] Failed to load track status data!
+[2026-03-12 13:58:25] [INFO] No cached data found for _extended_timing_data. Loading data...
+[2026-03-12 13:58:25] [INFO] Fetching timing data...
+[2026-03-12 13:58:29] [WARNING] Failed to load race control messages!
+[2026-03-12 13:58:29] [INFO] Finished loading data for 0 drivers: []
+[2026-03-12 13:58:29] [WARNING] Could not save laps: The data you are trying to access has not been loaded yet. See `Session.load`
+[2026-03-12 13:58:29] [INFO] Fetching 2026 R2 S
+[2026-03-12 13:58:29] [INFO] Loading data for Chinese Grand Prix - Sprint [v3.8.1]
+[2026-03-12 13:58:29] [INFO] No cached data found for session_info. Loading data...
+[2026-03-12 13:58:29] [INFO] Fetching session info data...
+[2026-03-12 13:58:30] [WARNING] Failed to load timing data!
+[2026-03-12 13:58:30] [INFO] No cached data found for car_data. Loading data...
+[2026-03-12 13:58:30] [INFO] Fetching car data...
+[2026-03-12 13:58:34] [WARNING] Failed to load session info data!
+[2026-03-12 13:58:34] [INFO] No cached data found for driver_info. Loading data...
+[2026-03-12 13:58:34] [INFO] Fetching driver list...
+[2026-03-12 13:58:34] [WARNING] Car telemetry data is unavailable!
+[2026-03-12 13:58:34] [INFO] No cached data found for position_data. Loading data...
+[2026-03-12 13:58:34] [INFO] Fetching position data...
+[2026-03-12 13:58:35] [INFO] SIMULATION MODE: Round 1
+[2026-03-12 13:58:35] [INFO] Session status (forced): {'fp1_done': True, 'fp2_done': True, 'fp3_done': True, 'sprint_quali_done': None, 'sprint_race_done': None, 'qualifying_done': True, 'race_done': True, 'previous_race_done': False, 'is_sprint_weekend': False}
+[2026-03-12 13:58:35] [INFO] Skipping 2026 R1 FP1 (already cached)
+[2026-03-12 13:58:35] [INFO] Skipping 2026 R1 FP2 (already cached)
+[2026-03-12 13:58:35] [INFO] Skipping 2026 R1 FP3 (already cached)
+[2026-03-12 13:58:35] [INFO] Skipping 2026 R1 Q (already cached)
+[2026-03-12 13:58:35] [INFO] Skipping 2026 R1 R (already cached)
+[2026-03-12 13:58:35] [INFO] Historical data already cached, skipping fetch
+[2026-03-12 13:58:38] [WARNING] Failed to load extended driver information!
+[2026-03-12 13:58:39] [WARNING] Car position data is unavailable!
+[2026-03-12 13:58:39] [WARNING] Failed to determine `Session.t0_date`!
+[2026-03-12 13:58:39] [INFO] No cached data found for weather_data. Loading data...
+[2026-03-12 13:58:39] [INFO] Fetching weather data...
+[2026-03-12 13:58:39] [WARNING] Round 1 result exists on disk. Verifying it was excluded from features...
+[2026-03-12 13:58:39] [INFO] LEAKAGE CHECK PASSED — Round 1 features are clean.
+[2026-03-12 13:58:39] [INFO] Imputed 23018 NaN values in numeric column 'grid_position_squared' with median 132.5000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'gap_to_pole_ms' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23018 NaN values in numeric column 'q_session_eliminated' with median 3.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23018 NaN values in numeric column 'front_row_flag' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23018 NaN values in numeric column 'top5_grid_flag' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23018 NaN values in numeric column 'top10_grid_flag' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'fp1_pace_rank' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'fp1_laps_completed' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'fp2_pace_rank' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'fp2_laps_completed' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'fp3_pace_rank' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'fp3_laps_completed' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'fp2_long_run_avg_s' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'fp2_long_run_rank' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'fp2_tire_deg_rate' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'fp_avg_pace_rank' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'red_flags_caused_fp_total' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'grid_vs_fp2_pace_delta' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 22 NaN values in numeric column 'final_position' with median 11.0000
+[2026-03-12 13:58:39] [INFO] Imputed 22 NaN values in numeric column 'points_scored' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'points_last_race' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'finish_position_last_race' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'avg_finish_last3_races' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'avg_finish_last5_races' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'dnf_count_2026' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'positions_gained_last_race' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'avg_positions_gained_2026' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'team_avg_finish_2026' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'team_dnf_rate_2026' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'driver_consistency_score' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 3912 NaN values in numeric column 'age' with median 30.0000
+[2026-03-12 13:58:39] [INFO] Imputed 3912 NaN values in numeric column 'driver_age' with median 30.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'driver_experience_years' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 22 NaN values in numeric column 'constructor_avg_at_circuit_3yr' with median 11.5545
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'driver_2025_championship_pos' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'constructor_2025_championship_pos' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'circuit_lap_count' with median 0.0000
+[2026-03-12 13:58:39] [INFO] Imputed 23040 NaN values in numeric column 'circuit_length_km' with median 0.0000
+[2026-03-12 13:58:40] [INFO] Saved features to data/processed/features_master.csv (23040 rows)
+[2026-03-12 13:58:40] [WARNING] No result data for this session available on Ergast! (This is expected for recent sessions)
+[2026-03-12 13:58:40] [WARNING] Failed to load driver list and session results!
+[2026-03-12 13:58:40] [INFO] No cached data found for session_status_data. Loading data...
+[2026-03-12 13:58:40] [INFO] Fetching session status data...
+[2026-03-12 13:58:41] [INFO] Training on rounds: []
+[2026-03-12 13:58:41] [INFO] Total training rows: 23018
+[2026-03-12 13:58:41] [INFO] Feature selection skipped — need 5+ races of 2026 data
+[2026-03-12 13:58:41] [INFO] Round 1: Auto-tuning skipped — need 3+ races
+[2026-03-12 13:58:41] [INFO] Round 1: Using saved params from best_params.json
+[2026-03-12 13:58:41] [INFO] Previous model RMSE: 1.3218
+[2026-03-12 13:58:41] [INFO] New model RMSE:      1.0832
+[2026-03-12 13:58:41] [INFO] Result: IMPROVED — saving new model ✅
+[2026-03-12 13:58:41] [INFO] Top 10 feature importance:
+points_scored                     0.860184
+constructor_avg_at_circuit_3yr    0.033031
+grid_position                     0.029569
+driver_age                        0.023360
+age                               0.022711
+circuit_type_encoded              0.018336
+is_street_circuit                 0.012808
+top10_grid_flag                   0.000000
+driver_experience_years           0.000000
+avg_positions_gained_2026         0.000000
+[2026-03-12 13:58:41] [INFO] Model trained: XGBoost, 0 2026 races
+[2026-03-12 13:58:41] [WARNING] WARNING: Features may not be differentiating drivers. 34 of 41 features are constant or NaN.
+[2026-03-12 13:58:43] [WARNING] Failed to load weather data!
+[2026-03-12 13:58:43] [INFO] No cached data found for race_control_messages. Loading data...
+[2026-03-12 13:58:43] [INFO] Fetching race control messages...
+[2026-03-12 13:58:45] [WARNING] Failed to load session status data!
+[2026-03-12 13:58:45] [INFO] No cached data found for lap_count. Loading data...
+[2026-03-12 13:58:45] [INFO] Fetching lap count data...
+[2026-03-12 13:58:45] [INFO] Saved prediction to predictions/round_01_prediction.json and predictions/round_01_prediction.md
+[2026-03-12 13:58:45] [INFO] Evaluating prediction for Round 1...
+[2026-03-12 13:58:48] [WARNING] Failed to load race control messages!
+[2026-03-12 13:58:48] [INFO] Finished loading data for 0 drivers: []
+[2026-03-12 13:58:48] [WARNING] Could not save laps: The data you are trying to access has not been loaded yet. See `Session.load`
+[2026-03-12 13:58:48] [INFO] Fetching 2026 R2 Q
+[2026-03-12 13:58:48] [INFO] Loading data for Australian Grand Prix - Race [v3.8.1]
+[2026-03-12 13:58:48] [INFO] Using cached data for session_info
+[2026-03-12 13:58:48] [INFO] Using cached data for driver_info
+[2026-03-12 13:58:48] [INFO] Loading data for Chinese Grand Prix - Qualifying [v3.8.1]
+[2026-03-12 13:58:48] [INFO] No cached data found for session_info. Loading data...
+[2026-03-12 13:58:48] [INFO] Fetching session info data...
+[2026-03-12 13:58:48] [INFO] Using cached data for session_status_data
+[2026-03-12 13:58:48] [INFO] Using cached data for lap_count
+[2026-03-12 13:58:48] [INFO] Using cached data for track_status_data
+[2026-03-12 13:58:48] [INFO] Using cached data for _extended_timing_data
+[2026-03-12 13:58:48] [INFO] Using cached data for timing_app_data
+[2026-03-12 13:58:48] [INFO] Processing timing data...
+[2026-03-12 13:58:48] [WARNING] No lap data for driver 81
+[2026-03-12 13:58:48] [WARNING] Failed to perform lap accuracy check - all laps marked as inaccurate (driver 81)
+[2026-03-12 13:58:48] [INFO] Using cached data for car_data
+[2026-03-12 13:58:49] [INFO] Using cached data for position_data
+[2026-03-12 13:58:50] [INFO] Using cached data for weather_data
+[2026-03-12 13:58:50] [INFO] Using cached data for race_control_messages
+[2026-03-12 13:58:50] [INFO] Finished loading data for 22 drivers: ['63', '12', '16', '44', '1', '3', '87', '41', '5', '10', '31', '23', '30', '43', '55', '11', '18', '14', '77', '6', '81', '27']
+[2026-03-12 13:58:50] [INFO] Saved laps to data/raw/sessions/2026_R1_R_laps.csv
+[2026-03-12 13:58:50] [INFO] Saved results to data/raw/sessions/2026_R1_R_results.csv
+[2026-03-12 13:58:50] [INFO] Evaluation: winner_correct=False, podium=0.00%, MAE=0.00
+[2026-03-12 13:58:50] [INFO] Running re-run consistency check...
+[2026-03-12 13:58:50] [WARNING] WARNING: Features may not be differentiating drivers. 34 of 41 features are constant or NaN.
+[2026-03-12 13:58:55] [INFO] Saved prediction to predictions/round_01_prediction.json and predictions/round_01_prediction.md
+[2026-03-12 13:58:55] [INFO] LEAKAGE TEST PASSED ✅
+[2026-03-12 13:58:55] [INFO] Simulation complete.
+[2026-03-12 13:59:04] [WARNING] Failed to load total lap count!
+[2026-03-12 13:59:04] [INFO] No cached data found for track_status_data. Loading data...
+[2026-03-12 13:59:04] [INFO] Fetching track status data...
+[2026-03-12 13:59:07] [WARNING] Failed to load session info data!
+[2026-03-12 13:59:07] [INFO] No cached data found for driver_info. Loading data...
+[2026-03-12 13:59:07] [INFO] Fetching driver list...
+[2026-03-12 13:59:08] [WARNING] Failed to load track status data!
+[2026-03-12 13:59:08] [INFO] No cached data found for _extended_timing_data. Loading data...
+[2026-03-12 13:59:08] [INFO] Fetching timing data...
+[2026-03-12 13:59:11] [WARNING] Failed to load extended driver information!
+[2026-03-12 13:59:13] [WARNING] No result data for this session available on Ergast! (This is expected for recent sessions)
+[2026-03-12 13:59:13] [WARNING] Failed to load driver list and session results!
+[2026-03-12 13:59:13] [INFO] No cached data found for session_status_data. Loading data...
+[2026-03-12 13:59:13] [INFO] Fetching session status data...
+[2026-03-12 13:59:27] [WARNING] Failed to load timing data!
+[2026-03-12 13:59:27] [INFO] No cached data found for car_data. Loading data...
+[2026-03-12 13:59:27] [INFO] Fetching car data...
+[2026-03-12 13:59:32] [WARNING] Car telemetry data is unavailable!
+[2026-03-12 13:59:32] [INFO] No cached data found for position_data. Loading data...
+[2026-03-12 13:59:32] [INFO] Fetching position data...
+[2026-03-12 13:59:32] [WARNING] Failed to load session status data!
+[2026-03-12 13:59:32] [INFO] No cached data found for track_status_data. Loading data...
+[2026-03-12 13:59:32] [INFO] Fetching track status data...
+[2026-03-12 13:59:37] [WARNING] Failed to load track status data!
+[2026-03-12 13:59:37] [INFO] No cached data found for _extended_timing_data. Loading data...
+[2026-03-12 13:59:37] [INFO] Fetching timing data...
+[2026-03-12 13:59:37] [WARNING] Car position data is unavailable!
+[2026-03-12 13:59:37] [WARNING] Failed to determine `Session.t0_date`!
+[2026-03-12 13:59:37] [INFO] No cached data found for weather_data. Loading data...
+[2026-03-12 13:59:37] [INFO] Fetching weather data...
+[2026-03-12 13:59:42] [WARNING] Failed to load weather data!
+[2026-03-12 13:59:42] [INFO] No cached data found for race_control_messages. Loading data...
+[2026-03-12 13:59:42] [INFO] Fetching race control messages...
+[2026-03-12 14:00:08] [WARNING] Failed to load timing data!
+[2026-03-12 14:00:08] [INFO] No cached data found for car_data. Loading data...
+[2026-03-12 14:00:08] [INFO] Fetching car data...
+[2026-03-12 14:00:12] [INFO] Detected current round: 2 (race date: 2026-03-15 07:00:00+00:00)
+[2026-03-12 14:00:12] [INFO] Current round: 2
+[2026-03-12 14:00:12] [INFO] Session status: {'fp1_done': False, 'fp2_done': False, 'fp3_done': False, 'sprint_quali_done': False, 'sprint_race_done': False, 'qualifying_done': False, 'race_done': False, 'previous_race_done': False, 'is_sprint_weekend': True}
+[2026-03-12 14:00:12] [INFO] Historical data already cached, skipping fetch
+[2026-03-12 14:00:13] [WARNING] Car telemetry data is unavailable!
+[2026-03-12 14:00:13] [INFO] No cached data found for position_data. Loading data...
+[2026-03-12 14:00:13] [INFO] Fetching position data...
+[2026-03-12 14:00:13] [WARNING] Failed to load race control messages!
+[2026-03-12 14:00:13] [INFO] Finished loading data for 0 drivers: []
+[2026-03-12 14:00:13] [WARNING] Could not save laps: The data you are trying to access has not been loaded yet. See `Session.load`
+[2026-03-12 14:00:13] [INFO] Fetching 2026 R2 Q
+[2026-03-12 14:00:13] [INFO] Loading data for Chinese Grand Prix - Qualifying [v3.8.1]
+[2026-03-12 14:00:13] [INFO] No cached data found for session_info. Loading data...
+[2026-03-12 14:00:13] [INFO] Fetching session info data...
+[2026-03-12 14:00:17] [INFO] LEAKAGE CHECK PASSED — Round 2 features are clean.
+[2026-03-12 14:00:17] [INFO] Imputed 23040 NaN values in numeric column 'grid_position_squared' with median 132.5000
+[2026-03-12 14:00:17] [INFO] Imputed 23062 NaN values in numeric column 'gap_to_pole_ms' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23040 NaN values in numeric column 'q_session_eliminated' with median 3.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23040 NaN values in numeric column 'front_row_flag' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23040 NaN values in numeric column 'top5_grid_flag' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23040 NaN values in numeric column 'top10_grid_flag' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23062 NaN values in numeric column 'fp1_pace_rank' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23062 NaN values in numeric column 'fp1_laps_completed' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23062 NaN values in numeric column 'fp2_pace_rank' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23062 NaN values in numeric column 'fp2_laps_completed' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23062 NaN values in numeric column 'fp3_pace_rank' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23062 NaN values in numeric column 'fp3_laps_completed' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23062 NaN values in numeric column 'fp2_long_run_avg_s' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23062 NaN values in numeric column 'fp2_long_run_rank' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23062 NaN values in numeric column 'fp2_tire_deg_rate' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23062 NaN values in numeric column 'fp_avg_pace_rank' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23062 NaN values in numeric column 'red_flags_caused_fp_total' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23062 NaN values in numeric column 'grid_vs_fp2_pace_delta' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 22 NaN values in numeric column 'final_position' with median 11.0000
+[2026-03-12 14:00:17] [INFO] Imputed 22 NaN values in numeric column 'points_scored' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 22 NaN values in numeric column 'grid_position' with median 11.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23040 NaN values in numeric column 'points_last_race' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23040 NaN values in numeric column 'finish_position_last_race' with median 11.5000
+[2026-03-12 14:00:17] [INFO] Imputed 23040 NaN values in numeric column 'avg_finish_last3_races' with median 11.5000
+[2026-03-12 14:00:17] [INFO] Imputed 23040 NaN values in numeric column 'avg_finish_last5_races' with median 11.5000
+[2026-03-12 14:00:17] [INFO] Imputed 23040 NaN values in numeric column 'dnf_count_2026' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23040 NaN values in numeric column 'positions_gained_last_race' with median 1.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23040 NaN values in numeric column 'avg_positions_gained_2026' with median 1.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23062 NaN values in numeric column 'team_avg_finish_2026' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23062 NaN values in numeric column 'team_dnf_rate_2026' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23062 NaN values in numeric column 'driver_consistency_score' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 3912 NaN values in numeric column 'age' with median 30.0000
+[2026-03-12 14:00:17] [INFO] Imputed 3912 NaN values in numeric column 'driver_age' with median 30.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23062 NaN values in numeric column 'driver_experience_years' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 44 NaN values in numeric column 'constructor_avg_at_circuit_3yr' with median 11.5545
+[2026-03-12 14:00:17] [INFO] Imputed 23062 NaN values in numeric column 'driver_2025_championship_pos' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23062 NaN values in numeric column 'constructor_2025_championship_pos' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23062 NaN values in numeric column 'circuit_lap_count' with median 0.0000
+[2026-03-12 14:00:17] [INFO] Imputed 23062 NaN values in numeric column 'circuit_length_km' with median 0.0000
+[2026-03-12 14:00:17] [WARNING] Car position data is unavailable!
+[2026-03-12 14:00:17] [WARNING] Failed to determine `Session.t0_date`!
+[2026-03-12 14:00:17] [INFO] No cached data found for weather_data. Loading data...
+[2026-03-12 14:00:17] [INFO] Fetching weather data...
+[2026-03-12 14:00:17] [INFO] Saved features to data/processed/features_master.csv (23062 rows)
+[2026-03-12 14:00:18] [WARNING] Failed to load session info data!
+[2026-03-12 14:00:18] [INFO] No cached data found for driver_info. Loading data...
+[2026-03-12 14:00:18] [INFO] Fetching driver list...
+[2026-03-12 14:00:18] [INFO] Training on rounds: [1]
+[2026-03-12 14:00:18] [INFO] Total training rows: 23040
+[2026-03-12 14:00:18] [INFO] Feature selection skipped — need 5+ races of 2026 data
+[2026-03-12 14:00:18] [INFO] Round 2: Auto-tuning skipped — need 3+ races
+[2026-03-12 14:00:18] [INFO] Round 2: Using saved params from best_params.json
+[2026-03-12 14:00:19] [INFO] Previous model incompatible with current features: feature_names mismatch: ['grid_position', 'grid_position_squared', 'gap_to_pole_
+[2026-03-12 14:00:19] [INFO] Replacing with new model.
+[2026-03-12 14:00:19] [INFO] Top 10 feature importance:
+points_scored                     0.823190
+grid_position                     0.044740
+constructor_avg_at_circuit_3yr    0.032866
+age                               0.024115
+driver_age                        0.022821
+circuit_type_encoded              0.020758
+is_street_circuit                 0.016928
+grid_position_squared             0.014582
+fp2_pace_rank                     0.000000
+positions_gained_last_race        0.000000
+[2026-03-12 14:00:19] [INFO] Model trained: XGBoost, 1 2026 races
+[2026-03-12 14:00:19] [INFO] Pipeline complete.
+[2026-03-12 14:00:22] [WARNING] Failed to load weather data!
+[2026-03-12 14:00:22] [INFO] No cached data found for race_control_messages. Loading data...
+[2026-03-12 14:00:22] [INFO] Fetching race control messages...
+[2026-03-12 14:00:22] [WARNING] Failed to load extended driver information!
+[2026-03-12 14:00:22] [WARNING] No result data for this session available on Ergast! (This is expected for recent sessions)
+[2026-03-12 14:00:22] [WARNING] Failed to load driver list and session results!
+[2026-03-12 14:00:22] [INFO] No cached data found for session_status_data. Loading data...
+[2026-03-12 14:00:22] [INFO] Fetching session status data...
+[2026-03-12 14:00:28] [WARNING] Failed to load session status data!
+[2026-03-12 14:00:28] [INFO] No cached data found for track_status_data. Loading data...
+[2026-03-12 14:00:28] [INFO] Fetching track status data...
+[2026-03-12 14:00:32] [WARNING] Failed to load track status data!
+[2026-03-12 14:00:32] [INFO] No cached data found for _extended_timing_data. Loading data...
+[2026-03-12 14:00:32] [INFO] Fetching timing data...
+[2026-03-12 14:00:36] [WARNING] Failed to load timing data!
+[2026-03-12 14:00:36] [INFO] No cached data found for car_data. Loading data...
+[2026-03-12 14:00:36] [INFO] Fetching car data...
+[2026-03-12 14:00:41] [WARNING] Car telemetry data is unavailable!
+[2026-03-12 14:00:41] [INFO] No cached data found for position_data. Loading data...
+[2026-03-12 14:00:41] [INFO] Fetching position data...
+[2026-03-12 14:00:41] [WARNING] Failed to load race control messages!
+[2026-03-12 14:00:41] [INFO] Finished loading data for 0 drivers: []
+[2026-03-12 14:00:41] [WARNING] Could not save laps: The data you are trying to access has not been loaded yet. See `Session.load`
+[2026-03-12 14:00:41] [INFO] Fetching 2026 R2 R
+[2026-03-12 14:00:41] [INFO] Loading data for Chinese Grand Prix - Race [v3.8.1]
+[2026-03-12 14:00:41] [INFO] No cached data found for session_info. Loading data...
+[2026-03-12 14:00:41] [INFO] Fetching session info data...
+[2026-03-12 14:00:45] [WARNING] Car position data is unavailable!
+[2026-03-12 14:00:45] [WARNING] Failed to determine `Session.t0_date`!
+[2026-03-12 14:00:45] [INFO] No cached data found for weather_data. Loading data...
+[2026-03-12 14:00:45] [INFO] Fetching weather data...
+[2026-03-12 14:00:45] [WARNING] Failed to load session info data!
+[2026-03-12 14:00:45] [INFO] No cached data found for driver_info. Loading data...
+[2026-03-12 14:00:45] [INFO] Fetching driver list...
+[2026-03-12 14:00:49] [WARNING] Failed to load weather data!
+[2026-03-12 14:00:49] [INFO] No cached data found for race_control_messages. Loading data...
+[2026-03-12 14:00:49] [INFO] Fetching race control messages...
+[2026-03-12 14:00:49] [WARNING] Failed to load extended driver information!
+[2026-03-12 14:00:49] [WARNING] No result data for this session available on Ergast! (This is expected for recent sessions)
+[2026-03-12 14:00:49] [WARNING] Failed to load driver list and session results!
+[2026-03-12 14:00:49] [INFO] No cached data found for session_status_data. Loading data...
+[2026-03-12 14:00:49] [INFO] Fetching session status data...
+[2026-03-12 14:00:53] [WARNING] Failed to load race control messages!
+[2026-03-12 14:00:53] [INFO] Finished loading data for 0 drivers: []
+[2026-03-12 14:00:53] [WARNING] Could not save laps: The data you are trying to access has not been loaded yet. See `Session.load`
+[2026-03-12 14:00:53] [INFO] Fetching 2026 R2 R
+[2026-03-12 14:00:53] [INFO] Loading data for Chinese Grand Prix - Race [v3.8.1]
+[2026-03-12 14:00:53] [INFO] No cached data found for session_info. Loading data...
+[2026-03-12 14:00:53] [INFO] Fetching session info data...
+[2026-03-12 14:00:53] [WARNING] Failed to load session status data!
+[2026-03-12 14:00:53] [INFO] No cached data found for lap_count. Loading data...
+[2026-03-12 14:00:53] [INFO] Fetching lap count data...
+[2026-03-12 14:00:57] [WARNING] Failed to load session info data!
+[2026-03-12 14:00:57] [INFO] No cached data found for driver_info. Loading data...
+[2026-03-12 14:00:57] [INFO] Fetching driver list...
+[2026-03-12 14:00:58] [WARNING] Failed to load total lap count!
+[2026-03-12 14:00:58] [INFO] No cached data found for track_status_data. Loading data...
+[2026-03-12 14:00:58] [INFO] Fetching track status data...
+[2026-03-12 14:01:02] [WARNING] Failed to load track status data!
+[2026-03-12 14:01:02] [INFO] No cached data found for _extended_timing_data. Loading data...
+[2026-03-12 14:01:02] [INFO] Fetching timing data...
+[2026-03-12 14:01:02] [WARNING] Failed to load extended driver information!
+[2026-03-12 14:01:02] [WARNING] No result data for this session available on Ergast! (This is expected for recent sessions)
+[2026-03-12 14:01:02] [WARNING] Failed to load driver list and session results!
+[2026-03-12 14:01:02] [INFO] No cached data found for session_status_data. Loading data...
+[2026-03-12 14:01:02] [INFO] Fetching session status data...
+[2026-03-12 14:01:06] [WARNING] Failed to load timing data!
+[2026-03-12 14:01:08] [WARNING] Cannot load lap times for first lap from Ergast. Timing data is not available for this session.
+[2026-03-12 14:01:08] [INFO] No cached data found for car_data. Loading data...
+[2026-03-12 14:01:08] [INFO] Fetching car data...
+[2026-03-12 14:01:12] [WARNING] Car telemetry data is unavailable!
+[2026-03-12 14:01:12] [INFO] No cached data found for position_data. Loading data...
+[2026-03-12 14:01:12] [INFO] Fetching position data...
+[2026-03-12 14:01:17] [WARNING] Car position data is unavailable!
+[2026-03-12 14:01:17] [WARNING] Failed to determine `Session.t0_date`!
+[2026-03-12 14:01:17] [INFO] No cached data found for weather_data. Loading data...
+[2026-03-12 14:01:17] [INFO] Fetching weather data...
+[2026-03-12 14:01:20] [WARNING] Failed to load session status data!
+[2026-03-12 14:01:20] [INFO] No cached data found for lap_count. Loading data...
+[2026-03-12 14:01:20] [INFO] Fetching lap count data...
+[2026-03-12 14:01:21] [WARNING] Failed to load weather data!
+[2026-03-12 14:01:21] [INFO] No cached data found for race_control_messages. Loading data...
+[2026-03-12 14:01:21] [INFO] Fetching race control messages...
+[2026-03-12 14:01:25] [WARNING] Failed to load total lap count!
+[2026-03-12 14:01:25] [INFO] No cached data found for track_status_data. Loading data...
+[2026-03-12 14:01:25] [INFO] Fetching track status data...
+[2026-03-12 14:01:25] [WARNING] Failed to load race control messages!
+[2026-03-12 14:01:25] [INFO] Finished loading data for 0 drivers: []
+[2026-03-12 14:01:25] [WARNING] Could not save laps: The data you are trying to access has not been loaded yet. See `Session.load`
+[2026-03-12 14:01:25] [INFO] Historical data already cached, skipping fetch
+[2026-03-12 14:01:29] [WARNING] Failed to load track status data!
+[2026-03-12 14:01:29] [INFO] No cached data found for _extended_timing_data. Loading data...
+[2026-03-12 14:01:29] [INFO] Fetching timing data...
+[2026-03-12 14:01:30] [INFO] LEAKAGE CHECK PASSED — Round 2 features are clean.
+[2026-03-12 14:01:30] [INFO] Imputed 23040 NaN values in numeric column 'grid_position_squared' with median 132.5000
+[2026-03-12 14:01:30] [INFO] Imputed 23062 NaN values in numeric column 'gap_to_pole_ms' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23040 NaN values in numeric column 'q_session_eliminated' with median 3.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23040 NaN values in numeric column 'front_row_flag' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23040 NaN values in numeric column 'top5_grid_flag' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23040 NaN values in numeric column 'top10_grid_flag' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23062 NaN values in numeric column 'fp1_pace_rank' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23062 NaN values in numeric column 'fp1_laps_completed' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23062 NaN values in numeric column 'fp2_pace_rank' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23062 NaN values in numeric column 'fp2_laps_completed' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23062 NaN values in numeric column 'fp3_pace_rank' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23062 NaN values in numeric column 'fp3_laps_completed' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23062 NaN values in numeric column 'fp2_long_run_avg_s' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23062 NaN values in numeric column 'fp2_long_run_rank' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23062 NaN values in numeric column 'fp2_tire_deg_rate' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23062 NaN values in numeric column 'fp_avg_pace_rank' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23062 NaN values in numeric column 'red_flags_caused_fp_total' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23062 NaN values in numeric column 'grid_vs_fp2_pace_delta' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 22 NaN values in numeric column 'final_position' with median 11.0000
+[2026-03-12 14:01:30] [INFO] Imputed 22 NaN values in numeric column 'points_scored' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 22 NaN values in numeric column 'grid_position' with median 11.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23040 NaN values in numeric column 'points_last_race' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23040 NaN values in numeric column 'finish_position_last_race' with median 11.5000
+[2026-03-12 14:01:30] [INFO] Imputed 23040 NaN values in numeric column 'avg_finish_last3_races' with median 11.5000
+[2026-03-12 14:01:30] [INFO] Imputed 23040 NaN values in numeric column 'avg_finish_last5_races' with median 11.5000
+[2026-03-12 14:01:30] [INFO] Imputed 23040 NaN values in numeric column 'dnf_count_2026' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23040 NaN values in numeric column 'positions_gained_last_race' with median 1.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23040 NaN values in numeric column 'avg_positions_gained_2026' with median 1.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23062 NaN values in numeric column 'team_avg_finish_2026' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23062 NaN values in numeric column 'team_dnf_rate_2026' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23062 NaN values in numeric column 'driver_consistency_score' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 3912 NaN values in numeric column 'age' with median 30.0000
+[2026-03-12 14:01:30] [INFO] Imputed 3912 NaN values in numeric column 'driver_age' with median 30.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23062 NaN values in numeric column 'driver_experience_years' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 44 NaN values in numeric column 'constructor_avg_at_circuit_3yr' with median 11.5545
+[2026-03-12 14:01:30] [INFO] Imputed 23062 NaN values in numeric column 'driver_2025_championship_pos' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23062 NaN values in numeric column 'constructor_2025_championship_pos' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23062 NaN values in numeric column 'circuit_lap_count' with median 0.0000
+[2026-03-12 14:01:30] [INFO] Imputed 23062 NaN values in numeric column 'circuit_length_km' with median 0.0000
+[2026-03-12 14:01:31] [INFO] Saved features to data/processed/features_master.csv (23062 rows)
+[2026-03-12 14:01:32] [INFO] Training on rounds: [1]
+[2026-03-12 14:01:32] [INFO] Total training rows: 23040
+[2026-03-12 14:01:32] [INFO] Feature selection skipped — need 5+ races of 2026 data
+[2026-03-12 14:01:32] [INFO] Round 2: Auto-tuning skipped — need 3+ races
+[2026-03-12 14:01:32] [INFO] Round 2: Using saved params from best_params.json
+[2026-03-12 14:01:32] [INFO] Previous model RMSE: 1.2868
+[2026-03-12 14:01:32] [INFO] New model RMSE:      1.0897
+[2026-03-12 14:01:32] [INFO] Result: IMPROVED — saving new model ✅
+[2026-03-12 14:01:32] [INFO] Top 10 feature importance:
+points_scored                     0.825462
+grid_position                     0.046185
+constructor_avg_at_circuit_3yr    0.032617
+age                               0.025866
+circuit_type_encoded              0.019044
+grid_position_squared             0.018328
+is_street_circuit                 0.017127
+driver_age                        0.015372
+fp1_pace_rank                     0.000000
+driver_experience_years           0.000000
+[2026-03-12 14:01:32] [INFO] Model trained: XGBoost, 1 2026 races
+[2026-03-12 14:01:32] [WARNING] WARNING: Features may not be differentiating drivers. 32 of 41 features are constant or NaN.
+[2026-03-12 14:01:32] [INFO] Feature importance (top 20):
+points_scored                        0.825462
+grid_position                        0.046185
+constructor_avg_at_circuit_3yr       0.032617
+age                                  0.025866
+circuit_type_encoded                 0.019044
+grid_position_squared                0.018328
+is_street_circuit                    0.017127
+driver_age                           0.015372
+fp1_pace_rank                        0.000000
+driver_experience_years              0.000000
+avg_positions_gained_2026            0.000000
+team_avg_finish_2026                 0.000000
+team_dnf_rate_2026                   0.000000
+driver_consistency_score             0.000000
+front_row_flag                       0.000000
+is_rookie_flag                       0.000000
+dnf_count_2026                       0.000000
+q_session_eliminated                 0.000000
+driver_2025_championship_pos         0.000000
+constructor_2025_championship_pos    0.000000
+[2026-03-12 14:01:33] [WARNING] Failed to load timing data!
+[2026-03-12 14:01:33] [WARNING] Cannot load lap times for first lap from Ergast. Timing data is not available for this session.
+[2026-03-12 14:01:33] [INFO] No cached data found for car_data. Loading data...
+[2026-03-12 14:01:33] [INFO] Fetching car data...
+[2026-03-12 14:01:36] [INFO] Saved prediction to predictions/round_02_prediction.json and predictions/round_02_prediction.md
+[2026-03-12 14:01:36] [INFO] Evaluating prediction for Round 2...
+[2026-03-12 14:01:36] [INFO] Loading data for Chinese Grand Prix - Race [v3.8.1]
+[2026-03-12 14:01:36] [INFO] No cached data found for session_info. Loading data...
+[2026-03-12 14:01:36] [INFO] Fetching session info data...
+[2026-03-12 14:01:37] [WARNING] Car telemetry data is unavailable!
+[2026-03-12 14:01:37] [INFO] No cached data found for position_data. Loading data...
+[2026-03-12 14:01:37] [INFO] Fetching position data...
+[2026-03-12 14:01:41] [WARNING] Failed to load session info data!
+[2026-03-12 14:01:41] [INFO] No cached data found for driver_info. Loading data...
+[2026-03-12 14:01:41] [INFO] Fetching driver list...
+[2026-03-12 14:01:41] [WARNING] Car position data is unavailable!
+[2026-03-12 14:01:41] [WARNING] Failed to determine `Session.t0_date`!
+[2026-03-12 14:01:41] [INFO] No cached data found for weather_data. Loading data...
+[2026-03-12 14:01:41] [INFO] Fetching weather data...
+[2026-03-12 14:01:45] [WARNING] Failed to load extended driver information!
+[2026-03-12 14:01:45] [WARNING] No result data for this session available on Ergast! (This is expected for recent sessions)
+[2026-03-12 14:01:45] [WARNING] Failed to load driver list and session results!
+[2026-03-12 14:01:45] [INFO] No cached data found for session_status_data. Loading data...
+[2026-03-12 14:01:45] [INFO] Fetching session status data...
+[2026-03-12 14:02:13] [WARNING] Failed to load weather data!
+[2026-03-12 14:02:13] [INFO] No cached data found for race_control_messages. Loading data...
+[2026-03-12 14:02:13] [INFO] Fetching race control messages...
+[2026-03-12 14:02:17] [WARNING] Failed to load session status data!
+[2026-03-12 14:02:17] [INFO] No cached data found for lap_count. Loading data...
+[2026-03-12 14:02:17] [INFO] Fetching lap count data...
+[2026-03-12 14:02:17] [WARNING] Failed to load race control messages!
+[2026-03-12 14:02:17] [INFO] Finished loading data for 0 drivers: []
+[2026-03-12 14:02:17] [WARNING] Could not save laps: The data you are trying to access has not been loaded yet. See `Session.load`
+[2026-03-12 14:02:17] [INFO] Historical data already cached, skipping fetch
+[2026-03-15 00:01:34] [INFO] SIMULATION MODE: Round 2
+[2026-03-15 00:01:35] [INFO] Session status (forced): {'fp1_done': True, 'fp2_done': True, 'fp3_done': False, 'sprint_quali_done': True, 'sprint_race_done': True, 'qualifying_done': True, 'race_done': True, 'previous_race_done': True, 'is_sprint_weekend': True}
+[2026-03-15 00:01:35] [INFO] Fetching 2026 R2 FP1
+[2026-03-15 00:01:35] [INFO] Loading data for Chinese Grand Prix - Practice 1 [v3.8.1]
+[2026-03-15 00:01:35] [INFO] No cached data found for session_info. Loading data...
+[2026-03-15 00:01:35] [INFO] Fetching session info data...
+[2026-03-15 00:01:36] [INFO] Data has been written to cache!
+[2026-03-15 00:01:36] [INFO] No cached data found for driver_info. Loading data...
+[2026-03-15 00:01:36] [INFO] Fetching driver list...
+[2026-03-15 00:01:36] [INFO] Data has been written to cache!
+[2026-03-15 00:01:37] [WARNING] No result data for this session available on Ergast! (This is expected for recent sessions)
+[2026-03-15 00:01:37] [INFO] No cached data found for session_status_data. Loading data...
+[2026-03-15 00:01:37] [INFO] Fetching session status data...
+[2026-03-15 00:01:38] [INFO] Data has been written to cache!
+[2026-03-15 00:01:38] [INFO] No cached data found for track_status_data. Loading data...
+[2026-03-15 00:01:38] [INFO] Fetching track status data...
+[2026-03-15 00:01:39] [INFO] Data has been written to cache!
+[2026-03-15 00:01:39] [INFO] No cached data found for _extended_timing_data. Loading data...
+[2026-03-15 00:01:39] [INFO] Fetching timing data...
+[2026-03-15 00:01:40] [INFO] Parsing timing data...
+[2026-03-15 00:01:40] [INFO] Data has been written to cache!
+[2026-03-15 00:01:40] [INFO] No cached data found for timing_app_data. Loading data...
+[2026-03-15 00:01:40] [INFO] Fetching timing app data...
+[2026-03-15 00:01:41] [INFO] Data has been written to cache!
+[2026-03-15 00:01:41] [INFO] Processing timing data...
+[2026-03-15 00:01:42] [INFO] No cached data found for car_data. Loading data...
+[2026-03-15 00:01:42] [INFO] Fetching car data...
+[2026-03-15 00:01:43] [INFO] Parsing car data...
+[2026-03-15 00:01:45] [INFO] Data has been written to cache!
+[2026-03-15 00:01:45] [INFO] No cached data found for position_data. Loading data...
+[2026-03-15 00:01:45] [INFO] Fetching position data...
+[2026-03-15 00:01:46] [INFO] Parsing position data...
+[2026-03-15 00:01:48] [INFO] Data has been written to cache!
+[2026-03-15 00:01:49] [INFO] No cached data found for weather_data. Loading data...
+[2026-03-15 00:01:49] [INFO] Fetching weather data...
+[2026-03-15 00:01:50] [INFO] Data has been written to cache!
+[2026-03-15 00:01:50] [INFO] No cached data found for race_control_messages. Loading data...
+[2026-03-15 00:01:50] [INFO] Fetching race control messages...
+[2026-03-15 00:01:50] [INFO] Data has been written to cache!
+[2026-03-15 00:01:50] [INFO] Finished loading data for 22 drivers: ['1', '3', '5', '6', '10', '11', '12', '14', '16', '18', '23', '27', '30', '31', '41', '43', '44', '55', '63', '77', '81', '87']
+[2026-03-15 00:01:51] [INFO] Saved laps to data/raw/sessions/2026_R2_FP1_laps.csv
+[2026-03-15 00:01:51] [INFO] Saved results to data/raw/sessions/2026_R2_FP1_results.csv
+[2026-03-15 00:01:51] [INFO] Fetching 2026 R2 FP2
+[2026-03-15 00:01:51] [WARNING] Failed to load session 2026 R2 FP2: Session type 'FP2' does not exist for this event
+[2026-03-15 00:01:51] [INFO] Fetching 2026 R2 SQ
+[2026-03-15 00:01:51] [INFO] Loading data for Chinese Grand Prix - Sprint Qualifying [v3.8.1]
+[2026-03-15 00:01:51] [INFO] No cached data found for session_info. Loading data...
+[2026-03-15 00:01:51] [INFO] Fetching session info data...
+[2026-03-15 00:01:51] [INFO] Data has been written to cache!
+[2026-03-15 00:01:51] [INFO] No cached data found for driver_info. Loading data...
+[2026-03-15 00:01:51] [INFO] Fetching driver list...
+[2026-03-15 00:01:52] [INFO] Data has been written to cache!
+[2026-03-15 00:01:52] [WARNING] Sprint Qualifying is not supported by Ergast! Limited results are calculated from timing data.
+[2026-03-15 00:01:52] [INFO] No cached data found for session_status_data. Loading data...
+[2026-03-15 00:01:52] [INFO] Fetching session status data...
+[2026-03-15 00:01:53] [INFO] Data has been written to cache!
+[2026-03-15 00:01:53] [INFO] No cached data found for track_status_data. Loading data...
+[2026-03-15 00:01:53] [INFO] Fetching track status data...
+[2026-03-15 00:01:54] [INFO] Data has been written to cache!
+[2026-03-15 00:01:54] [INFO] No cached data found for _extended_timing_data. Loading data...
+[2026-03-15 00:01:54] [INFO] Fetching timing data...
+[2026-03-15 00:01:55] [INFO] Parsing timing data...
+[2026-03-15 00:01:55] [INFO] Data has been written to cache!
+[2026-03-15 00:01:55] [INFO] No cached data found for timing_app_data. Loading data...
+[2026-03-15 00:01:55] [INFO] Fetching timing app data...
+[2026-03-15 00:01:56] [INFO] Data has been written to cache!
+[2026-03-15 00:01:56] [INFO] Processing timing data...
+[2026-03-15 00:01:56] [WARNING] No lap data for driver 11
+[2026-03-15 00:01:56] [WARNING] Failed to perform lap accuracy check - all laps marked as inaccurate (driver 11)
+[2026-03-15 00:01:56] [INFO] No cached data found for car_data. Loading data...
+[2026-03-15 00:01:56] [INFO] Fetching car data...
+[2026-03-15 00:01:58] [INFO] Parsing car data...
+[2026-03-15 00:02:00] [INFO] Data has been written to cache!
+[2026-03-15 00:02:00] [INFO] No cached data found for position_data. Loading data...
+[2026-03-15 00:02:00] [INFO] Fetching position data...
+[2026-03-15 00:02:01] [INFO] Parsing position data...
+[2026-03-15 00:02:02] [INFO] Data has been written to cache!
+[2026-03-15 00:02:03] [INFO] No cached data found for weather_data. Loading data...
+[2026-03-15 00:02:03] [INFO] Fetching weather data...
+[2026-03-15 00:02:04] [INFO] Data has been written to cache!
+[2026-03-15 00:02:04] [INFO] No cached data found for race_control_messages. Loading data...
+[2026-03-15 00:02:04] [INFO] Fetching race control messages...
+[2026-03-15 00:02:04] [INFO] Data has been written to cache!
+[2026-03-15 00:02:04] [INFO] Finished loading data for 22 drivers: ['63', '12', '1', '44', '81', '16', '10', '3', '87', '6', '27', '31', '30', '5', '41', '43', '55', '23', '14', '18', '77', '11']
+[2026-03-15 00:02:04] [INFO] Saved laps to data/raw/sessions/2026_R2_SQ_laps.csv
+[2026-03-15 00:02:04] [INFO] Saved results to data/raw/sessions/2026_R2_SQ_results.csv
+[2026-03-15 00:02:04] [INFO] Fetching 2026 R2 S
+[2026-03-15 00:02:04] [INFO] Loading data for Chinese Grand Prix - Sprint [v3.8.1]
+[2026-03-15 00:02:04] [INFO] No cached data found for session_info. Loading data...
+[2026-03-15 00:02:04] [INFO] Fetching session info data...
+[2026-03-15 00:02:05] [INFO] Data has been written to cache!
+[2026-03-15 00:02:05] [INFO] No cached data found for driver_info. Loading data...
+[2026-03-15 00:02:05] [INFO] Fetching driver list...
+[2026-03-15 00:02:06] [INFO] Data has been written to cache!
+[2026-03-15 00:02:08] [INFO] No cached data found for session_status_data. Loading data...
+[2026-03-15 00:02:08] [INFO] Fetching session status data...
+[2026-03-15 00:02:09] [INFO] Data has been written to cache!
+[2026-03-15 00:02:09] [INFO] No cached data found for lap_count. Loading data...
+[2026-03-15 00:02:09] [INFO] Fetching lap count data...
+[2026-03-15 00:02:11] [INFO] Data has been written to cache!
+[2026-03-15 00:02:11] [INFO] No cached data found for track_status_data. Loading data...
+[2026-03-15 00:02:11] [INFO] Fetching track status data...
+[2026-03-15 00:02:12] [INFO] Data has been written to cache!
+[2026-03-15 00:02:12] [INFO] No cached data found for _extended_timing_data. Loading data...
+[2026-03-15 00:02:12] [INFO] Fetching timing data...
+[2026-03-15 00:02:13] [INFO] Parsing timing data...
+[2026-03-15 00:02:13] [INFO] Data has been written to cache!
+[2026-03-15 00:02:13] [INFO] No cached data found for timing_app_data. Loading data...
+[2026-03-15 00:02:13] [INFO] Fetching timing app data...
+[2026-03-15 00:02:14] [INFO] Data has been written to cache!
+[2026-03-15 00:02:14] [INFO] Processing timing data...
+[2026-03-15 00:02:15] [INFO] No cached data found for car_data. Loading data...
+[2026-03-15 00:02:15] [INFO] Fetching car data...
+[2026-03-15 00:02:15] [INFO] Parsing car data...
+[2026-03-15 00:02:17] [INFO] Data has been written to cache!
+[2026-03-15 00:02:17] [INFO] No cached data found for position_data. Loading data...
+[2026-03-15 00:02:17] [INFO] Fetching position data...
+[2026-03-15 00:02:18] [INFO] Parsing position data...
+[2026-03-15 00:02:20] [WARNING] Driver 241: Position data is incomplete!
+[2026-03-15 00:02:20] [WARNING] Driver 242: Position data is incomplete!
+[2026-03-15 00:02:20] [WARNING] Driver 243: Position data is incomplete!
+[2026-03-15 00:02:20] [INFO] Data has been written to cache!
+[2026-03-15 00:02:21] [INFO] No cached data found for weather_data. Loading data...
+[2026-03-15 00:02:21] [INFO] Fetching weather data...
+[2026-03-15 00:02:21] [INFO] Data has been written to cache!
+[2026-03-15 00:02:21] [INFO] No cached data found for race_control_messages. Loading data...
+[2026-03-15 00:02:21] [INFO] Fetching race control messages...
+[2026-03-15 00:02:22] [INFO] Data has been written to cache!
+[2026-03-15 00:02:22] [WARNING] Driver 63 completed the race distance 00:00.009000 before the recorded end of the session.
+[2026-03-15 00:02:22] [INFO] Finished loading data for 22 drivers: ['63', '16', '44', '1', '12', '81', '30', '87', '3', '31', '10', '55', '5', '43', '6', '23', '14', '18', '11', '27', '77', '41']
+[2026-03-15 00:02:22] [INFO] Saved laps to data/raw/sessions/2026_R2_S_laps.csv
+[2026-03-15 00:02:22] [INFO] Saved results to data/raw/sessions/2026_R2_S_results.csv
+[2026-03-15 00:02:22] [INFO] Fetching 2026 R2 Q
+[2026-03-15 00:02:22] [INFO] Loading data for Chinese Grand Prix - Qualifying [v3.8.1]
+[2026-03-15 00:02:22] [INFO] No cached data found for session_info. Loading data...
+[2026-03-15 00:02:22] [INFO] Fetching session info data...
+[2026-03-15 00:02:22] [INFO] Data has been written to cache!
+[2026-03-15 00:02:22] [INFO] No cached data found for driver_info. Loading data...
+[2026-03-15 00:02:22] [INFO] Fetching driver list...
+[2026-03-15 00:02:22] [INFO] Data has been written to cache!
+[2026-03-15 00:02:23] [INFO] No cached data found for session_status_data. Loading data...
+[2026-03-15 00:02:23] [INFO] Fetching session status data...
+[2026-03-15 00:02:23] [INFO] Data has been written to cache!
+[2026-03-15 00:02:23] [INFO] No cached data found for track_status_data. Loading data...
+[2026-03-15 00:02:23] [INFO] Fetching track status data...
+[2026-03-15 00:02:24] [INFO] Data has been written to cache!
+[2026-03-15 00:02:24] [INFO] No cached data found for _extended_timing_data. Loading data...
+[2026-03-15 00:02:24] [INFO] Fetching timing data...
+[2026-03-15 00:02:25] [INFO] Parsing timing data...
+[2026-03-15 00:02:25] [INFO] Data has been written to cache!
+[2026-03-15 00:02:25] [INFO] No cached data found for timing_app_data. Loading data...
+[2026-03-15 00:02:25] [INFO] Fetching timing app data...
+[2026-03-15 00:02:25] [INFO] Data has been written to cache!
+[2026-03-15 00:02:25] [INFO] Processing timing data...
+[2026-03-15 00:02:26] [INFO] No cached data found for car_data. Loading data...
+[2026-03-15 00:02:26] [INFO] Fetching car data...
+[2026-03-15 00:02:27] [INFO] Parsing car data...
+[2026-03-15 00:02:29] [INFO] Data has been written to cache!
+[2026-03-15 00:02:29] [INFO] No cached data found for position_data. Loading data...
+[2026-03-15 00:02:29] [INFO] Fetching position data...
+[2026-03-15 00:02:30] [INFO] Parsing position data...
+[2026-03-15 00:02:32] [INFO] Data has been written to cache!
+[2026-03-15 00:02:32] [INFO] No cached data found for weather_data. Loading data...
+[2026-03-15 00:02:32] [INFO] Fetching weather data...
+[2026-03-15 00:02:33] [INFO] Data has been written to cache!
+[2026-03-15 00:02:33] [INFO] No cached data found for race_control_messages. Loading data...
+[2026-03-15 00:02:33] [INFO] Fetching race control messages...
+[2026-03-15 00:02:33] [INFO] Data has been written to cache!
+[2026-03-15 00:02:33] [INFO] Finished loading data for 22 drivers: ['12', '63', '44', '16', '81', '1', '10', '3', '6', '87', '27', '43', '31', '30', '41', '5', '55', '23', '14', '77', '18', '11']
+[2026-03-15 00:02:33] [INFO] Saved laps to data/raw/sessions/2026_R2_Q_laps.csv
+[2026-03-15 00:02:33] [INFO] Saved results to data/raw/sessions/2026_R2_Q_results.csv
+[2026-03-15 00:02:33] [INFO] Fetching 2026 R2 R
+[2026-03-15 00:02:33] [INFO] Loading data for Chinese Grand Prix - Race [v3.8.1]
+[2026-03-15 00:02:33] [INFO] No cached data found for session_info. Loading data...
+[2026-03-15 00:02:33] [INFO] Fetching session info data...
+[2026-03-15 00:02:37] [WARNING] Failed to load session info data!
+[2026-03-15 00:02:37] [INFO] No cached data found for driver_info. Loading data...
+[2026-03-15 00:02:37] [INFO] Fetching driver list...
+[2026-03-15 00:02:45] [WARNING] Failed to load extended driver information!
+[2026-03-15 00:02:45] [WARNING] No result data for this session available on Ergast! (This is expected for recent sessions)
+[2026-03-15 00:02:45] [WARNING] Failed to load driver list and session results!
+[2026-03-15 00:02:45] [INFO] No cached data found for session_status_data. Loading data...
+[2026-03-15 00:02:45] [INFO] Fetching session status data...
+[2026-03-15 00:02:46] [WARNING] Failed to load session status data!
+[2026-03-15 00:02:46] [INFO] No cached data found for lap_count. Loading data...
+[2026-03-15 00:02:46] [INFO] Fetching lap count data...
+[2026-03-15 00:02:47] [WARNING] Failed to load total lap count!
+[2026-03-15 00:02:47] [INFO] No cached data found for track_status_data. Loading data...
+[2026-03-15 00:02:47] [INFO] Fetching track status data...
+[2026-03-15 00:02:49] [WARNING] Failed to load track status data!
+[2026-03-15 00:02:49] [INFO] No cached data found for _extended_timing_data. Loading data...
+[2026-03-15 00:02:49] [INFO] Fetching timing data...
+[2026-03-15 00:02:50] [WARNING] Failed to load timing data!
+[2026-03-15 00:02:51] [WARNING] Cannot load lap times for first lap from Ergast. Timing data is not available for this session.
+[2026-03-15 00:02:51] [INFO] No cached data found for car_data. Loading data...
+[2026-03-15 00:02:51] [INFO] Fetching car data...
+[2026-03-15 00:02:53] [WARNING] Car telemetry data is unavailable!
+[2026-03-15 00:02:53] [INFO] No cached data found for position_data. Loading data...
+[2026-03-15 00:02:53] [INFO] Fetching position data...
+[2026-03-15 00:02:55] [WARNING] Car position data is unavailable!
+[2026-03-15 00:02:55] [WARNING] Failed to determine `Session.t0_date`!
+[2026-03-15 00:02:55] [INFO] No cached data found for weather_data. Loading data...
+[2026-03-15 00:02:55] [INFO] Fetching weather data...
+[2026-03-15 00:02:57] [WARNING] Failed to load weather data!
+[2026-03-15 00:02:57] [INFO] No cached data found for race_control_messages. Loading data...
+[2026-03-15 00:02:57] [INFO] Fetching race control messages...
+[2026-03-15 00:02:58] [WARNING] Failed to load race control messages!
+[2026-03-15 00:02:58] [INFO] Finished loading data for 0 drivers: []
+[2026-03-15 00:02:58] [WARNING] Could not save laps: The data you are trying to access has not been loaded yet. See `Session.load`
+[2026-03-15 00:02:58] [INFO] Historical data already cached, skipping fetch
+[2026-03-15 00:03:00] [INFO] LEAKAGE CHECK PASSED — Round 2 features are clean.
+[2026-03-15 00:03:00] [INFO] Imputed 23018 NaN values in numeric column 'grid_position_squared' with median 132.5000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'gap_to_pole_ms' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23018 NaN values in numeric column 'q_session_eliminated' with median 3.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23018 NaN values in numeric column 'front_row_flag' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23018 NaN values in numeric column 'top5_grid_flag' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23018 NaN values in numeric column 'top10_grid_flag' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'fp1_pace_rank' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'fp1_laps_completed' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'fp2_pace_rank' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'fp2_laps_completed' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'fp3_pace_rank' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'fp3_laps_completed' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'fp2_long_run_avg_s' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'fp2_long_run_rank' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'fp2_tire_deg_rate' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'fp_avg_pace_rank' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'red_flags_caused_fp_total' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'grid_vs_fp2_pace_delta' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 22 NaN values in numeric column 'final_position' with median 11.0000
+[2026-03-15 00:03:00] [INFO] Imputed 22 NaN values in numeric column 'points_scored' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'sprint_quali_position' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'sprint_race_finish' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'sprint_positions_gained' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'sprint_race_points' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23040 NaN values in numeric column 'points_last_race' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23040 NaN values in numeric column 'finish_position_last_race' with median 11.5000
+[2026-03-15 00:03:00] [INFO] Imputed 23040 NaN values in numeric column 'avg_finish_last3_races' with median 11.5000
+[2026-03-15 00:03:00] [INFO] Imputed 23040 NaN values in numeric column 'avg_finish_last5_races' with median 11.5000
+[2026-03-15 00:03:00] [INFO] Imputed 23040 NaN values in numeric column 'dnf_count_2026' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23040 NaN values in numeric column 'positions_gained_last_race' with median 1.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23040 NaN values in numeric column 'avg_positions_gained_2026' with median 1.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'team_avg_finish_2026' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'team_dnf_rate_2026' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'driver_consistency_score' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 3912 NaN values in numeric column 'age' with median 30.0000
+[2026-03-15 00:03:00] [INFO] Imputed 3912 NaN values in numeric column 'driver_age' with median 30.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'driver_experience_years' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 26 NaN values in numeric column 'constructor_avg_at_circuit_3yr' with median 11.5545
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'driver_2025_championship_pos' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'constructor_2025_championship_pos' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'circuit_lap_count' with median 0.0000
+[2026-03-15 00:03:00] [INFO] Imputed 23062 NaN values in numeric column 'circuit_length_km' with median 0.0000
+[2026-03-15 00:03:01] [INFO] Saved features to data/processed/features_master.csv (23062 rows)
+[2026-03-15 00:03:03] [INFO] Training on rounds: [1]
+[2026-03-15 00:03:03] [INFO] Total training rows: 23040
+[2026-03-15 00:03:03] [INFO] Feature selection skipped — need 5+ races of 2026 data
+[2026-03-15 00:03:03] [INFO] Round 2: Auto-tuning skipped — need 3+ races
+[2026-03-15 00:03:03] [INFO] Round 2: Using saved params from best_params.json
+[2026-03-15 00:03:03] [INFO] Previous model incompatible with current features: feature_names mismatch: ['grid_position_squared', 'gap_to_pole_ms', 'q_session_e
+[2026-03-15 00:03:03] [INFO] Replacing with new model.
+[2026-03-15 00:03:03] [INFO] Top 10 feature importance:
+points_scored                     0.839023
+grid_position                     0.040708
+constructor_avg_at_circuit_3yr    0.029842
+age                               0.022467
+driver_age                        0.019637
+circuit_type_encoded              0.018602
+is_street_circuit                 0.015258
+grid_position_squared             0.014463
+fp2_pace_rank                     0.000000
+avg_finish_last5_races            0.000000
+[2026-03-15 00:03:03] [INFO] Model trained: XGBoost, 1 2026 races
+[2026-03-15 00:03:03] [WARNING] WARNING: Features may not be differentiating drivers. 30 of 45 features are constant or NaN.
+[2026-03-15 00:03:03] [INFO] Feature importance (top 20):
+points_scored                     0.839023
+grid_position                     0.040708
+constructor_avg_at_circuit_3yr    0.029842
+age                               0.022467
+driver_age                        0.019637
+circuit_type_encoded              0.018602
+is_street_circuit                 0.015258
+grid_position_squared             0.014463
+fp2_pace_rank                     0.000000
+avg_finish_last5_races            0.000000
+positions_gained_last_race        0.000000
+avg_positions_gained_2026         0.000000
+team_avg_finish_2026              0.000000
+team_dnf_rate_2026                0.000000
+driver_consistency_score          0.000000
+top10_grid_flag                   0.000000
+top5_grid_flag                    0.000000
+driver_experience_years           0.000000
+is_rookie_flag                    0.000000
+front_row_flag                    0.000000
+[2026-03-15 00:03:06] [INFO] Saved prediction to predictions/round_02_prediction.json and predictions/round_02_prediction.md
+[2026-03-15 00:03:06] [INFO] Evaluating prediction for Round 2...
+[2026-03-15 00:03:06] [INFO] Loading data for Chinese Grand Prix - Race [v3.8.1]
+[2026-03-15 00:03:06] [INFO] No cached data found for session_info. Loading data...
+[2026-03-15 00:03:06] [INFO] Fetching session info data...
+[2026-03-15 00:03:07] [WARNING] Failed to load session info data!
+[2026-03-15 00:03:07] [INFO] No cached data found for driver_info. Loading data...
+[2026-03-15 00:03:07] [INFO] Fetching driver list...
+[2026-03-15 00:03:09] [WARNING] Failed to load extended driver information!
+[2026-03-15 00:03:09] [WARNING] No result data for this session available on Ergast! (This is expected for recent sessions)
+[2026-03-15 00:03:09] [WARNING] Failed to load driver list and session results!
+[2026-03-15 00:03:09] [INFO] No cached data found for session_status_data. Loading data...
+[2026-03-15 00:03:09] [INFO] Fetching session status data...
+[2026-03-15 00:03:11] [WARNING] Failed to load session status data!
+[2026-03-15 00:03:11] [INFO] No cached data found for lap_count. Loading data...
+[2026-03-15 00:03:11] [INFO] Fetching lap count data...
+[2026-03-15 00:03:12] [WARNING] Failed to load total lap count!
+[2026-03-15 00:03:12] [INFO] No cached data found for track_status_data. Loading data...
+[2026-03-15 00:03:12] [INFO] Fetching track status data...
+[2026-03-15 00:03:14] [WARNING] Failed to load track status data!
+[2026-03-15 00:03:14] [INFO] No cached data found for _extended_timing_data. Loading data...
+[2026-03-15 00:03:14] [INFO] Fetching timing data...
+[2026-03-15 00:03:16] [WARNING] Failed to load timing data!
+[2026-03-15 00:03:16] [WARNING] Cannot load lap times for first lap from Ergast. Timing data is not available for this session.
+[2026-03-15 00:03:16] [INFO] No cached data found for car_data. Loading data...
+[2026-03-15 00:03:16] [INFO] Fetching car data...
+[2026-03-15 00:03:17] [WARNING] Car telemetry data is unavailable!
+[2026-03-15 00:03:17] [INFO] No cached data found for position_data. Loading data...
+[2026-03-15 00:03:17] [INFO] Fetching position data...
+[2026-03-15 00:03:19] [WARNING] Car position data is unavailable!
+[2026-03-15 00:03:19] [WARNING] Failed to determine `Session.t0_date`!
+[2026-03-15 00:03:19] [INFO] No cached data found for weather_data. Loading data...
+[2026-03-15 00:03:19] [INFO] Fetching weather data...
+[2026-03-15 00:03:20] [WARNING] Failed to load weather data!
+[2026-03-15 00:03:20] [INFO] No cached data found for race_control_messages. Loading data...
+[2026-03-15 00:03:20] [INFO] Fetching race control messages...
+[2026-03-15 00:03:21] [WARNING] Failed to load race control messages!
+[2026-03-15 00:03:21] [INFO] Finished loading data for 0 drivers: []
+[2026-03-15 00:03:21] [WARNING] Could not save laps: The data you are trying to access has not been loaded yet. See `Session.load`
+[2026-03-15 00:03:21] [WARNING] No race results for round 2
+[2026-03-15 00:03:21] [INFO] Running re-run consistency check...
+[2026-03-15 00:03:21] [WARNING] WARNING: Features may not be differentiating drivers. 30 of 45 features are constant or NaN.
+[2026-03-15 00:03:21] [INFO] Feature importance (top 20):
+points_scored                     0.839023
+grid_position                     0.040708
+constructor_avg_at_circuit_3yr    0.029842
+age                               0.022467
+driver_age                        0.019637
+circuit_type_encoded              0.018602
+is_street_circuit                 0.015258
+grid_position_squared             0.014463
+fp2_pace_rank                     0.000000
+avg_finish_last5_races            0.000000
+positions_gained_last_race        0.000000
+avg_positions_gained_2026         0.000000
+team_avg_finish_2026              0.000000
+team_dnf_rate_2026                0.000000
+driver_consistency_score          0.000000
+top10_grid_flag                   0.000000
+top5_grid_flag                    0.000000
+driver_experience_years           0.000000
+is_rookie_flag                    0.000000
+front_row_flag                    0.000000
+[2026-03-15 00:03:23] [INFO] Saved prediction to predictions/round_02_prediction.json and predictions/round_02_prediction.md
+[2026-03-15 00:03:23] [INFO] LEAKAGE TEST PASSED ✅
+[2026-03-15 00:03:23] [INFO] Simulation complete.

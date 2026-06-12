@@ -1,0 +1,125 @@
+Phase 1 — Verify It Actually Works (This Week)
+Step 1: Simulate All Completed 2026 Rounds
+Right now Australia (Round 1) is the only completed race. Run:
+bashpython simulate.py --round 1
+Check:
+
+All 22 drivers have different predicted positions
+LEAKAGE TEST PASSED prints
+Evaluation table shows predicted vs actual
+training_log.json was updated
+
+Step 2: Run The Live Pipeline
+bashpython main.py
+Check:
+
+Auto-detects Round 2 China correctly
+Fetches whatever FP sessions are available
+Does NOT crash
+Prints current session status
+
+Step 3: Watch It Predict China In Real Time
+China Grand Prix weekend is March 21–23 2026. Each time a session finishes, run:
+bashpython main.py   # after FP1
+python main.py   # after FP2
+python main.py   # after Sprint Qualifying
+python main.py   # after Sprint Race      ← prediction gets much better here
+python main.py   # after Qualifying       ← this is the final pre-race prediction
+Watch the predicted order change and sharpen as more session data comes in. The Sprint race result especially will be very informative.
+
+Phase 2 — After China Race (March 23)
+bashpython main.py   # auto-evaluates China prediction vs actual result
+Now you have 2 races of 2026 data. Check training_log.json:
+json{
+  "round_1": { "winner_correct": true, "podium_accuracy": 0.67, "top10_accuracy": 0.70 },
+  "round_2": { "winner_correct": ?, "podium_accuracy": ?, "top10_accuracy": ? }
+}
+```
+
+Is Round 2 accuracy higher than Round 1? It should be. If not, that is a signal to investigate feature engineering.
+
+---
+
+## Phase 3 — The Full Season Routine
+
+From Round 3 onwards your routine is just this:
+```
+Race weekend starts
+    ↓
+python main.py runs automatically (or you run it manually)
+    ↓
+Prediction generates after qualifying
+    ↓
+Race happens
+    ↓
+python main.py again
+    ↓
+Auto-evaluates + retrains + tunes if round % 3 == 0
+    ↓
+Repeat for 24 rounds
+```
+
+---
+
+## Phase 4 — Things To Do Between Races
+
+These are improvements you can make between race weekends when you have time:
+
+### Add More Features Gradually
+After Round 3, ask Cursor to add:
+```
+- Weather forecast feature (rain probability from open-meteo API)
+- Tire compound strategy feature from FP2 long runs
+- dnf_risk_score per driver (as discussed earlier)
+- Sector time delta features from qualifying
+```
+
+Only add one feature at a time. After adding each one, run simulate.py on past rounds and check if RMSE improves or gets worse. Keep it if better, delete it if worse.
+
+### Track Your Accuracy Properly
+After Round 5, you should have a meaningful accuracy trend. Open training_log.json and look for:
+```
+Round 1:  top3_accuracy = 0.33  ← cold start, expected
+Round 2:  top3_accuracy = 0.50  ← improving
+Round 3:  top3_accuracy = 0.60  ← model learning
+Round 5:  top3_accuracy = 0.70  ← solid
+Round 10: top3_accuracy = 0.78  ← good
+Round 18: top3_accuracy = 0.85  ← target
+If accuracy is NOT improving round by round, stop and investigate before adding features. The problem will almost always be either leakage or bad rolling feature logic.
+
+Phase 5 — Make It Presentable (For University / Portfolio)
+Once the model is running cleanly through Round 4–5, do these:
+Run the Streamlit Dashboard
+bashstreamlit run app/streamlit_app.py
+```
+
+This gives you a visual interface showing predictions, feature importance, and season accuracy trend. Good for showing classmates or lecturers.
+
+### Write a README.md
+Ask Cursor:
+```
+Write a README.md for this project that explains:
+- What the model does
+- How to run it (python main.py)
+- How the data pipeline works
+- What accuracy it has achieved so far
+- The 2026 regulation black swan problem and how we handled it
+- Feature list and why each was chosen
+Push to GitHub
+bashgit init
+git add .
+git commit -m "F1 2026 predictor - Round N complete"
+git push
+```
+
+Add a `.gitignore` that excludes `data/cache/` (too large) but includes everything else.
+
+---
+
+## The Single Most Important Thing
+
+The model is only as good as the data it sees. Your most valuable action between races is not adding complex models — it is **running `python main.py` consistently every session of every race weekend** so the pipeline always has the freshest data.
+```
+Consistency > Complexity
+Fresh data > Better algorithms
+By Round 12 you will have a genuinely impressive self-improving F1 predictor built entirely from scratch. That is a strong portfolio project and a real ML engineering achievement.
